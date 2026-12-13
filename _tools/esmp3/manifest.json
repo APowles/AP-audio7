@@ -1,6 +1,398 @@
 {
 "page": "Eton A Level French Paper 2 Texts.html",
 "clips": {
+"0994e7d21d2c765e": {
+"lang": "fr",
+"text": "La façon dont Joffo répartit les rôles entre les deux frères mérite réflexion : l’histoire est racontée par Jo, mais elle semble dirigée par Maurice, son aîné."
+},
+"6c5647e834d3ed51": {
+"lang": "en",
+"text": "The way in which Joffo shares out the roles between the two brothers deserves thought: the story is told by Jo, but it seems to be directed by Maurice, his elder brother."
+},
+"f657e5b96fbc13f7": {
+"lang": "fr",
+"text": "Certes, Maurice décide pendant le voyage et sauve son frère à Nice ; toutefois, Jo finit par agir seul."
+},
+"bef5e39923c81839": {
+"lang": "en",
+"text": "Admittedly, Maurice decides during the journey and saves his brother in Nice; however, Jo ends up acting alone."
+},
+"03d8de050d271945": {
+"lang": "fr",
+"text": "Je soutiendrais donc que cette idée n’est juste qu’en partie."
+},
+"54c27a6cafeb4395": {
+"lang": "en",
+"text": "I would therefore argue that this idea is only partly right."
+},
+"8a5a7fbd793825ee": {
+"lang": "fr",
+"text": "D’emblée, il convient de se concentrer sur l’autorité de Maurice pendant le voyage."
+},
+"ced6af4b1fc801bc": {
+"lang": "en",
+"text": "From the outset, we should concentrate on Maurice’s authority during the journey."
+},
+"88be7f2787d4ce8f": {
+"lang": "fr",
+"text": "De fait, c’est lui qui parle et qui décide pour deux."
+},
+"ddfb855c5cc9aa8e": {
+"lang": "en",
+"text": "Indeed, he is the one who speaks and decides for both of them."
+},
+"aeef78edc8127700": {
+"lang": "fr",
+"text": "Il suffit de penser à la gare d’Austerlitz : pour passer devant la file, il prétend que son petit frère a « mal au pied »."
+},
+"385f93b80f94e0ab": {
+"lang": "en",
+"text": "You need only think of the Gare d’Austerlitz: to get in front of the queue, he claims that his little brother has “a sore foot”."
+},
+"47ad8c980919dbf2": {
+"lang": "fr",
+"text": "Dès le premier chapitre, le narrateur le reconnaît d’ailleurs : « C’est Maurice qui pose les questions »."
+},
+"9adc4cead066c713": {
+"lang": "en",
+"text": "From the first chapter, moreover, the narrator admits it: “It is Maurice who asks the questions”."
+},
+"2074bbcc764336f8": {
+"lang": "fr",
+"text": "Après avoir franchi la ligne de démarcation, Maurice la repasse même huit fois pour guider d’autres fugitifs, ce qui lui rapporte vingt mille francs."
+},
+"e1733bbb69f716dd": {
+"lang": "en",
+"text": "After crossing the demarcation line, Maurice even goes back across it eight times to guide other fugitives, which earns him twenty thousand francs."
+},
+"4c662a8b81ba53d5": {
+"lang": "fr",
+"text": "Il est donc clair que, sur la route, l’histoire est bien dirigée par Maurice."
+},
+"37f906933b0ad433": {
+"lang": "en",
+"text": "It is therefore clear that, on the road, the story is indeed directed by Maurice."
+},
+"7a269bc49cea2eb9": {
+"lang": "fr",
+"text": "Un deuxième aspect mérite d’être souligné : Maurice dirige aussi les événements au moment le plus dangereux."
+},
+"b402a826f93fa4b4": {
+"lang": "en",
+"text": "A second aspect deserves to be stressed: Maurice also directs events at the most dangerous moment."
+},
+"85ec39623e6a73a0": {
+"lang": "fr",
+"text": "En effet, à l’hôtel Excelsior, c’est lui qui répond aux Allemands."
+},
+"a8c5de09b6f74d06": {
+"lang": "en",
+"text": "Indeed, at the Hôtel Excelsior, he is the one who answers the Germans."
+},
+"aaa8322763fee6b5": {
+"lang": "fr",
+"text": "Le meilleur exemple en est l’interrogatoire : « parfaitement maître de lui », il affirme que les deux frères ne sont pas juifs."
+},
+"3686c16c9ecbf873": {
+"lang": "en",
+"text": "The best example of this is the interrogation: “perfectly in control of himself”, he states that the two brothers are not Jewish."
+},
+"54411c57c4b9022d": {
+"lang": "fr",
+"text": "Libéré pour quarante-huit heures, il rapporte ensuite les certificats de communion qui sauvent son frère."
+},
+"c9561d07fb00209f": {
+"lang": "en",
+"text": "Released for forty-eight hours, he then brings back the communion certificates which save his brother."
+},
+"798f97d8b56ea6b0": {
+"lang": "fr",
+"text": "Il y a fort à parier que si Maurice n’était pas revenu, Jo aurait été déporté."
+},
+"a490e9b5a6199573": {
+"lang": "en",
+"text": "It is a safe bet that if Maurice had not come back, Jo would have been deported."
+},
+"5f8b60c3ae120b9f": {
+"lang": "fr",
+"text": "C’est encore lui qui trouve, plus tard, le travail de Jo à la librairie Mancelier."
+},
+"e0840db06a37928b": {
+"lang": "en",
+"text": "It is he again who, later, finds Jo’s job at the Mancelier bookshop."
+},
+"87bcaf437b01853e": {
+"lang": "fr",
+"text": "On comprend dès lors pourquoi cette histoire semble dirigée par Maurice."
+},
+"66ebd5174cc8ea8c": {
+"lang": "en",
+"text": "One can therefore understand why this story seems to be directed by Maurice."
+},
+"93f40fcbc0709453": {
+"lang": "fr",
+"text": "Toutefois, il est tout aussi clair que Jo ne se contente pas de raconter."
+},
+"c01646dd478052ee": {
+"lang": "en",
+"text": "However, it is just as clear that Jo does not merely tell the story."
+},
+"fa14ae5942672e58": {
+"lang": "fr",
+"text": "Qui plus est, à la fin du livre, c’est lui qui agit seul."
+},
+"6d2b8b0287dd32b9": {
+"lang": "en",
+"text": "What is more, at the end of the book, he is the one who acts alone."
+},
+"96a849fc868b6872": {
+"lang": "fr",
+"text": "C’est notamment le cas lorsque, à la Libération, il sauve Mancelier en affirmant devant la foule : « Bien sûr, il le savait ! »"
+},
+"afa276b1814db065": {
+"lang": "en",
+"text": "This is notably the case when, at the Liberation, he saves Mancelier by declaring in front of the crowd: “Of course he knew!”"
+},
+"114e6f78f935b74d": {
+"lang": "fr",
+"text": "Bien qu’il soit le plus jeune, il tient ensuite tête aux F.F.I. qui veulent l’empêcher de rentrer à Paris."
+},
+"7426195bd67cf545": {
+"lang": "en",
+"text": "Although he is the younger, he then stands up to the F.F.I. men who want to stop him going home to Paris."
+},
+"ef5ec21f66a2cc96": {
+"lang": "fr",
+"text": "En choisissant de faire de Jo son narrateur, Joffo nous montre d’ailleurs Maurice à travers l’admiration de son cadet."
+},
+"063d08bffc00a1fd": {
+"lang": "en",
+"text": "By choosing to make Jo his narrator, Joffo moreover shows us Maurice through his younger brother’s admiration."
+},
+"a462bf8d968cf1cb": {
+"lang": "fr",
+"text": "Ainsi, l’histoire est racontée par Jo, mais elle n’est pas dirigée jusqu’au bout par Maurice."
+},
+"90e0c5664449c4b0": {
+"lang": "en",
+"text": "Thus the story is told by Jo, but it is not directed by Maurice right to the end."
+},
+"0ebe17115febd23d": {
+"lang": "fr",
+"text": "Pour conclure, cette idée est juste pour le voyage et pour l’épisode de Nice, où Maurice décide et sauve son frère."
+},
+"451f00ecb8748aa7": {
+"lang": "en",
+"text": "To conclude, this idea is right for the journey and for the Nice episode, where Maurice decides and saves his brother."
+},
+"263113c367795001": {
+"lang": "fr",
+"text": "Elle l’est moins à la fin, quand Jo agit seul."
+},
+"52058b43d8fa649e": {
+"lang": "en",
+"text": "It is less so at the end, when Jo acts alone."
+},
+"d18ec68a663444b3": {
+"lang": "fr",
+"text": "Ainsi, loin d’être simplement le narrateur, Jo est aussi le héros de sa propre histoire."
+},
+"5a4fff7777095aaf": {
+"lang": "en",
+"text": "Thus, far from being simply the narrator, Jo is also the hero of his own story."
+},
+"775d633890c1469a": {
+"lang": "fr",
+"text": "Certes, l’ordre du père, « ne l’avouez jamais », paraît impossible à suivre pour deux enfants livrés à eux-mêmes ; toutefois, Jo et Maurice y obéissent pendant toute l’Occupation."
+},
+"417f5ab67ca7a515": {
+"lang": "en",
+"text": "Admittedly, the father’s order, “never admit it”, seems impossible to follow for two children left to fend for themselves; however, Jo and Maurice obey it throughout the Occupation."
+},
+"6079ec8383cdc335": {
+"lang": "fr",
+"text": "Ils nient sur la route, puis devant la Gestapo."
+},
+"3aec5dd4c6052ffb": {
+"lang": "en",
+"text": "They deny it on the road, then in front of the Gestapo."
+},
+"db2aba9a0a4c3960": {
+"lang": "fr",
+"text": "Je soutiendrais donc qu’ils réussissent à suivre cet ordre, mais ni seuls, ni sans en payer le prix."
+},
+"1a8861eadc46bc7c": {
+"lang": "en",
+"text": "I would therefore argue that they succeed in following this order, but neither alone nor without paying the price for it."
+},
+"e18fd87562b8d8a6": {
+"lang": "fr",
+"text": "D’emblée, il convient de se concentrer sur l’obéissance des deux frères pendant le voyage."
+},
+"101039eaa2b8ab10": {
+"lang": "en",
+"text": "From the outset, we should concentrate on the two brothers’ obedience during the journey."
+},
+"5bf1156e5c4970f5": {
+"lang": "fr",
+"text": "De fait, ils ne font d’exception pour personne."
+},
+"38f0a990eb37df14": {
+"lang": "en",
+"text": "Indeed, they make an exception for no one."
+},
+"2675a763f000f399": {
+"lang": "fr",
+"text": "Un passage particulièrement révélateur est celui où, près de la ligne de démarcation, un inconnu leur demande : « Vous êtes juifs ? »"
+},
+"94ebb6125e733037": {
+"lang": "en",
+"text": "A particularly revealing passage is the one where, near the demarcation line, a stranger asks them: “Are you Jewish?”"
+},
+"2eecb5a3f856ef50": {
+"lang": "fr",
+"text": "Maurice répond « Non », alors même que cet homme, juif lui aussi, cherche comme eux à passer en zone libre."
+},
+"955159a8cbf9aaf3": {
+"lang": "en",
+"text": "Maurice answers “No”, even though this man, who is Jewish too, is trying like them to cross into the free zone."
+},
+"96d89b9e0c950021": {
+"lang": "fr",
+"text": "Ce que révèle cette scène, c’est que les garçons appliquent l’ordre à la lettre : leur père leur avait interdit d’en parler même à leur meilleur ami."
+},
+"4692c7646eef1a2f": {
+"lang": "en",
+"text": "What this scene reveals is that the boys apply the order to the letter: their father had forbidden them to speak of it even to their best friend."
+},
+"bd1c5564f038ddda": {
+"lang": "fr",
+"text": "Il est donc clair que, sur la route, Jo et Maurice réussissent pleinement à suivre cet ordre."
+},
+"edaeda772c847be0": {
+"lang": "en",
+"text": "It is therefore clear that, on the road, Jo and Maurice succeed fully in following this order."
+},
+"8d8cc842e9f87fc2": {
+"lang": "fr",
+"text": "Un deuxième aspect mérite d’être souligné : ils obéissent encore devant la Gestapo."
+},
+"093ccfbeef429d31": {
+"lang": "en",
+"text": "A second aspect deserves to be stressed: they still obey in front of the Gestapo."
+},
+"0a699ee6da1e6103": {
+"lang": "fr",
+"text": "En effet, à l’hôtel Excelsior, ils continuent de nier malgré les interrogatoires."
+},
+"d531cda7bcf08fff": {
+"lang": "en",
+"text": "Indeed, at the Hôtel Excelsior, they go on denying it in spite of the interrogations."
+},
+"38f39a5c8a1379bf": {
+"lang": "fr",
+"text": "Prenons l’exemple de l’interrogatoire où un Allemand leur affirme : « Vous êtes juifs. »"
+},
+"65858b9ab95c06ff": {
+"lang": "en",
+"text": "Let us take the example of the interrogation in which a German tells them: “You are Jewish.”"
+},
+"0ba4e2e5e5fed4c2": {
+"lang": "fr",
+"text": "Maurice répond non et explique leur circoncision par une opération."
+},
+"4b4f02493a15e7ab": {
+"lang": "en",
+"text": "Maurice answers no and explains their circumcision as an operation."
+},
+"7f520b1cefa94c7a": {
+"lang": "fr",
+"text": "Toutefois, s’ils n’avaient pas été aidés par le médecin, qui confirme leur mensonge, et par le curé, qui fournit des certificats de communion, leur obéissance n’aurait pas suffi."
+},
+"f7b3c66686bc6814": {
+"lang": "en",
+"text": "However, if they had not been helped by the doctor, who confirms their lie, and by the priest, who provides communion certificates, their obedience would not have been enough."
+},
+"42aba76b394c5119": {
+"lang": "fr",
+"text": "On comprend dès lors pourquoi il faut nuancer : ils réussissent à suivre l’ordre, mais pas seuls."
+},
+"1cc9083cad6e5c0a": {
+"lang": "en",
+"text": "One can therefore understand why we must qualify this: they succeed in following the order, but not alone."
+},
+"98674fbf59fdc950": {
+"lang": "fr",
+"text": "Reste à examiner le prix de cette obéissance."
+},
+"fa31a296bb123b1f": {
+"lang": "en",
+"text": "It remains to examine the price of this obedience."
+},
+"57d9b28289eb6c6e": {
+"lang": "fr",
+"text": "Qui plus est, l’ordre n’est suivi que tant que dure le danger."
+},
+"d649cfb8e9936447": {
+"lang": "en",
+"text": "What is more, the order is followed only for as long as the danger lasts."
+},
+"adb9b777c8f698b0": {
+"lang": "fr",
+"text": "Songeons à la Libération : devant le colonel des F.F.I., Jo se présente enfin sans mentir : « Joseph Joffo, je suis juif. »"
+},
+"24e6afd59e15e96c": {
+"lang": "en",
+"text": "Let us think of the Liberation: in front of the F.F.I. colonel, Jo at last introduces himself without lying: “Joseph Joffo, I am Jewish.”"
+},
+"b684704681166096": {
+"lang": "fr",
+"text": "Ce détail est loin d’être anodin : pendant des mois, il avait caché son identité à Mancelier, qui l’abritait sans rien savoir."
+},
+"d78720451bb95c0d": {
+"lang": "en",
+"text": "This detail is far from insignificant: for months he had hidden his identity from Mancelier, who was sheltering him without knowing anything."
+},
+"163257b2319d4681": {
+"lang": "fr",
+"text": "Bien que l’ordre ait été suivi jusqu’au bout, Jo a le sentiment qu’on lui a volé son enfance."
+},
+"aebaa63ecd074b7b": {
+"lang": "en",
+"text": "Although the order was followed to the end, Jo feels that his childhood has been stolen from him."
+},
+"56b3200ee609d7f1": {
+"lang": "fr",
+"text": "Ainsi, Jo et Maurice ont réussi à suivre l’ordre de leur père, mais ce succès a un coût."
+},
+"bda4ca925f44a021": {
+"lang": "en",
+"text": "Thus Jo and Maurice succeeded in following their father’s order, but this success has a cost."
+},
+"e88e336faf7529af": {
+"lang": "fr",
+"text": "Pour conclure, Jo et Maurice réussissent à suivre l’ordre de leur père, sur la route comme devant la Gestapo."
+},
+"f69a2a3ed4b1aa15": {
+"lang": "en",
+"text": "To conclude, Jo and Maurice succeed in following their father’s order, on the road as in front of the Gestapo."
+},
+"8ea58ed7c6566a56": {
+"lang": "fr",
+"text": "Ils n’y parviennent toutefois ni seuls, ni sans souffrir."
+},
+"1c140e972d84cb66": {
+"lang": "en",
+"text": "They do not manage it, however, either alone or without suffering."
+},
+"747e07b72057c47c": {
+"lang": "fr",
+"text": "En dernière analyse, seule la fin du danger permet à Jo de dire enfin qui il est."
+},
+"1284e957703709c5": {
+"lang": "en",
+"text": "In the final analysis, only the end of the danger allows Jo to say at last who he is."
+},
 "530cb39fccec589e": {
 "lang": "fr",
 "text": "La façon dont l’auteur fait arriver les deux garçons dans la zone libre mérite réflexion : à première vue, on pourrait penser que cet épisode n’est qu’une déception."
@@ -6649,6 +7041,422 @@
 "lang": "en",
 "text": "It is not a caricature, since Meursault himself recognises that he is the criminal."
 },
+"a69fc5ab32118451": {
+"lang": "fr",
+"text": "Il serait trop simpliste d’affirmer que, pour Julien, ce film se résume à un Au Revoir l’Enfance."
+},
+"1d338890a1461475": {
+"lang": "en",
+"text": "It would be too simplistic to claim that, for Julien, this film comes down to an Au Revoir l’Enfance."
+},
+"b3926ee858c43b98": {
+"lang": "fr",
+"text": "Certes, Julien y quitte bel et bien l’enfance ; toutefois, les autres adieux, plus tragiques, comptent davantage."
+},
+"631bd756d71b6904": {
+"lang": "en",
+"text": "Admittedly, Julien does leave childhood behind in it; however, the other farewells, more tragic, matter more."
+},
+"aa9110eabb64ed6d": {
+"lang": "fr",
+"text": "Voyons d’abord l’enfant du début, puis sa prise de conscience, enfin les adieux qui dépassent son enfance."
+},
+"950fe2c1c8866741": {
+"lang": "en",
+"text": "Let us look first at the child of the opening, then his awakening, and finally the farewells that go beyond his childhood."
+},
+"4563df91afb592cd": {
+"lang": "fr",
+"text": "Tout d’abord, Julien est encore, au début du film, un enfant qui n’est pas prêt à grandir."
+},
+"1d674cdbdb03757a": {
+"lang": "en",
+"text": "First of all, at the start of the film Julien is still a child who is not ready to grow up."
+},
+"dfd651d0e02693f2": {
+"lang": "fr",
+"text": "De fait, il prétend détester ses parents, mais il s’accroche à sa mère de toutes ses forces."
+},
+"90cd104dc40c8151": {
+"lang": "en",
+"text": "Indeed, he claims to hate his parents, but he clings to his mother with all his strength."
+},
+"90eb94dbb2465a1b": {
+"lang": "fr",
+"text": "Prenons l’exemple de la gare : Julien déclare « Je ne pleure pas », puis se jette contre sa mère."
+},
+"9ef4dc42a0d4039c": {
+"lang": "en",
+"text": "Let us take the example of the station: Julien declares “I’m not crying”, then throws himself against his mother."
+},
+"ac2f665789c382b3": {
+"lang": "fr",
+"text": "À travers ces mots, il joue au dur, mais le gros plan sur leur étreinte les dément."
+},
+"bdda33c5c6c74946": {
+"lang": "en",
+"text": "Through these words, he plays the tough guy, but the close-up on their embrace belies them."
+},
+"0bf8f358b89d2417": {
+"lang": "fr",
+"text": "Bien qu’il se dise insensible, il pleure dans le train, derrière la vitre, en voyant la trace de rouge qu’elle a laissée sur sa joue."
+},
+"4386d3d88fe30b06": {
+"lang": "en",
+"text": "Although he claims to be unfeeling, he cries in the train, behind the window, on seeing the trace of red that she left on his cheek."
+},
+"078aece67bfb65e7": {
+"lang": "fr",
+"text": "Il est donc clair qu’au début du film, l’enfance de Julien est bien réelle."
+},
+"b236975fa179912d": {
+"lang": "en",
+"text": "It is therefore clear that at the start of the film, Julien’s childhood is very real."
+},
+"52b5e794045b631c": {
+"lang": "fr",
+"text": "Ensuite, l’amitié pour Bonnet fait entrer Julien dans le monde des adultes."
+},
+"0f979c7a7a70cf18": {
+"lang": "en",
+"text": "Next, his friendship with Bonnet brings Julien into the adult world."
+},
+"5fff610ff01db7f2": {
+"lang": "fr",
+"text": "En effet, c’est à travers lui que Julien découvre la persécution."
+},
+"20f9254b4fc06cd4": {
+"lang": "en",
+"text": "Indeed, it is through him that Julien discovers persecution."
+},
+"552a3f14002b56fb": {
+"lang": "fr",
+"text": "Songeons à la scène du restaurant, où Julien demande à sa mère : « On n’est pas juifs, nous ? »"
+},
+"1a5cf049542bd952": {
+"lang": "en",
+"text": "Let us think of the restaurant scene, where Julien asks his mother: “We’re not Jewish, are we?”"
+},
+"f7f388f6bf0030f0": {
+"lang": "fr",
+"text": "Ce que de telles paroles trahissent, c’est une conscience qui s’éveille."
+},
+"dd4f09da6c09126d": {
+"lang": "en",
+"text": "What such words betray is a conscience that is awakening."
+},
+"25448588b39d591b": {
+"lang": "fr",
+"text": "Peut-être Julien devine-t-il que la persécution peut aussi le toucher."
+},
+"72d7987992bd5e7f": {
+"lang": "en",
+"text": "Perhaps Julien guesses that persecution can touch him too."
+},
+"42e7d5c55d757967": {
+"lang": "fr",
+"text": "Devant Muller, le plan sur Julien, Bonnet à l’arrière-plan, montre qu’un seul regard suffit ensuite à lui ôter toute innocence."
+},
+"e380b18108db1c6b": {
+"lang": "en",
+"text": "In front of Muller, the shot on Julien, Bonnet in the background, shows that a single glance is then enough to strip him of all innocence."
+},
+"5fe6f81f394a056b": {
+"lang": "fr",
+"text": "Ainsi, pour Julien, l’enfance s’achève dans la découverte de la violence des adultes."
+},
+"b4add9205f685f22": {
+"lang": "en",
+"text": "Thus, for Julien, childhood ends in the discovery of the violence of adults."
+},
+"e1756f453ab20c40": {
+"lang": "fr",
+"text": "Toutefois, il est tout aussi clair que ce titre serait trop étroit pour le film."
+},
+"34c0c25e57eb9dd5": {
+"lang": "en",
+"text": "However, it is just as clear that this title would be too narrow for the film."
+},
+"5d953d52699b9582": {
+"lang": "fr",
+"text": "Qui plus est, les véritables adieux du film s’adressent à ceux qui disparaissent."
+},
+"72b4be55b28b394d": {
+"lang": "en",
+"text": "What is more, the film’s real farewells are addressed to those who disappear."
+},
+"dd713138cbfdf66a": {
+"lang": "fr",
+"text": "Le meilleur exemple en est le départ du Père Jean, qui lance : « Au revoir, les enfants ! »"
+},
+"fcd171f00da8b83d": {
+"lang": "en",
+"text": "The best example is Father Jean’s departure, as he calls out: “Goodbye, children!”"
+},
+"479236833f76776e": {
+"lang": "fr",
+"text": "Si l’on compare avec Julien, dont la vie continue, ces quatre vies s’interrompent brutalement."
+},
+"e2957fe15e6e4ea3": {
+"lang": "en",
+"text": "If we compare with Julien, whose life goes on, these four lives are brutally cut short."
+},
+"98c3202d9f22a05a": {
+"lang": "fr",
+"text": "Il n’en reste pas moins que, sur son visage d’enfant, une voix d’adulte promet de se rappeler « chaque seconde » de ce matin."
+},
+"15ecd43ba19f0a62": {
+"lang": "en",
+"text": "The fact remains that, over his child’s face, an adult voice promises to remember “every second” of that morning."
+},
+"5378e582a7bfeda8": {
+"lang": "fr",
+"text": "Il y a quelque chose de bouleversant dans ce contraste entre le visage et la voix."
+},
+"c5bc3838cb7a6532": {
+"lang": "en",
+"text": "There is something deeply moving in this contrast between the face and the voice."
+},
+"49faf7785d9b69f4": {
+"lang": "fr",
+"text": "Cette fin n’a donc rien d’un simple adieu à l’enfance."
+},
+"b44d0c4635211580": {
+"lang": "en",
+"text": "This ending is therefore nothing like a simple farewell to childhood."
+},
+"92ea8f67af311f9c": {
+"lang": "fr",
+"text": "Pour conclure, si le film marque la fin de l’enfance de Julien, il n’en demeure pas moins que l’adieu s’adresse d’abord à ceux qui disparaissent."
+},
+"e6ea6155c07b0c5c": {
+"lang": "en",
+"text": "To conclude, while the film marks the end of Julien’s childhood, the fact remains that the farewell is addressed first of all to those who disappear."
+},
+"8de84af8c6f712b0": {
+"lang": "fr",
+"text": "Au Revoir l’Enfance exprimerait donc une vérité, mais une vérité partielle."
+},
+"72e1c30542dc4d7c": {
+"lang": "en",
+"text": "Au Revoir l’Enfance would therefore express a truth, but a partial one."
+},
+"8cc3db0c5d1ff934": {
+"lang": "fr",
+"text": "Julien grandit ; les autres disparaissent."
+},
+"e27753d556ff1c49": {
+"lang": "en",
+"text": "Julien grows up; the others disappear."
+},
+"f67cb92cea4a7b2c": {
+"lang": "fr",
+"text": "Il convient de se demander dans quelle mesure comprendre Joseph revient à lui pardonner."
+},
+"74263ba5a8418e61": {
+"lang": "en",
+"text": "We should ask to what extent understanding Joseph amounts to forgiving him."
+},
+"bc06806d45846d67": {
+"lang": "fr",
+"text": "Certes, le mépris et l’injustice expliquent sa rancune ; toutefois, rien n’excuse ce qu’il fait aux enfants juifs."
+},
+"22926c536d6b6180": {
+"lang": "en",
+"text": "Admittedly, contempt and injustice explain his resentment; however, nothing excuses what he does to the Jewish children."
+},
+"adf4eb44adfbea6b": {
+"lang": "fr",
+"text": "Il faut donc distinguer expliquer et excuser : le mépris subi, l’injustice, puis la faute elle-même."
+},
+"d7732feec4dc1a98": {
+"lang": "en",
+"text": "We must therefore distinguish explaining from excusing: the contempt he suffers, the injustice, then the wrong itself."
+},
+"4873b2e147285f36": {
+"lang": "fr",
+"text": "Tout d’abord, il convient de considérer le mépris dont Joseph est constamment l’objet."
+},
+"a88599c62c211f1e": {
+"lang": "en",
+"text": "First of all, we should consider the contempt of which Joseph is constantly the object."
+},
+"dff1e5fe4022053b": {
+"lang": "fr",
+"text": "De fait, il est humilié par les élèves comme par la cuisinière, qui le frappe."
+},
+"34257f069d640dd4": {
+"lang": "en",
+"text": "Indeed, he is humiliated by the pupils as well as by the cook, who hits him."
+},
+"54f0ff720b3b35bf": {
+"lang": "fr",
+"text": "C’est précisément cette idée que l’on observe lorsque des élèves le font tomber dans la boue chaque fois qu’il se relève."
+},
+"ea79c41c22a480ea": {
+"lang": "en",
+"text": "It is precisely this idea that we see when some pupils knock him down into the mud every time he gets up."
+},
+"ea85fbf802c2adae": {
+"lang": "fr",
+"text": "Ce que révèle cette scène, c’est qu’il se sent traité comme une bête : « Je suis pas un chien ! »"
+},
+"f5b992dcff053127": {
+"lang": "en",
+"text": "What this scene reveals is that he feels treated like an animal: “I’m not a dog!”"
+},
+"327cf709fdf298f4": {
+"lang": "fr",
+"text": "Plus tard, Mme Perrin le frappe, l’accusant de vol."
+},
+"e4a33e0c16bfdfa4": {
+"lang": "en",
+"text": "Later, Mme Perrin hits him, accusing him of theft."
+},
+"26ca7ca74cfdd834": {
+"lang": "fr",
+"text": "Cela est d’autant plus frappant que ces élèves, selon le Père Jean, viennent « de familles aisées »."
+},
+"5a891cb86f8b9dbb": {
+"lang": "en",
+"text": "This is all the more striking because these pupils, according to Father Jean, come “from well-off families”."
+},
+"e75b6dfb5fc657d2": {
+"lang": "fr",
+"text": "C’est en cela que ses actes sont compréhensibles : ils naissent de l’humiliation."
+},
+"d9c3bde865aee02a": {
+"lang": "en",
+"text": "It is in this that his actions are understandable: they are born of humiliation."
+},
+"fdc63c1f8628ece1": {
+"lang": "fr",
+"text": "De plus, il est essentiel de garder à l’esprit que son renvoi est injuste, comme le reconnaît le Père Jean."
+},
+"b308885a0eb2e8bb": {
+"lang": "en",
+"text": "Moreover, it is essential to bear in mind that his dismissal is unjust, as Father Jean himself admits."
+},
+"160e9fb179345e11": {
+"lang": "fr",
+"text": "En effet, seul Joseph perd sa place, alors que les élèves sont seulement privés de sortie."
+},
+"917e2b19459841a6": {
+"lang": "en",
+"text": "Indeed, only Joseph loses his job, whereas the pupils are merely forbidden to go out."
+},
+"89fb0f3462a2f0a9": {
+"lang": "fr",
+"text": "Le meilleur exemple que l’on puisse en donner est celui de son bureau, où il avoue : « je commets une injustice »."
+},
+"e4efecab8c3c15e3": {
+"lang": "en",
+"text": "The best example one can give of this is that of his office, where he admits: “I am committing an injustice”."
+},
+"46fd72c58ee54131": {
+"lang": "fr",
+"text": "Or, Joseph, qui n’a « même pas où coucher », proteste : « C’est pas juste »."
+},
+"66fd3bdd7f14d071": {
+"lang": "en",
+"text": "Now, Joseph, who has “nowhere even to sleep”, protests: “It’s not fair”."
+},
+"f92de57362b7c7cf": {
+"lang": "fr",
+"text": "Le directeur, lui, semble regretter sa décision, depuis la porte de son bureau : ce détail est loin d’être anodin."
+},
+"f4b5aec5a281b745": {
+"lang": "en",
+"text": "The headmaster, for his part, seems to regret his decision, from the doorway of his office: this detail is far from insignificant."
+},
+"e1ab9b73d58f2743": {
+"lang": "fr",
+"text": "Ainsi, un renvoi injuste, dont le directeur lui-même convient, rend la rancune de Joseph compréhensible."
+},
+"3fac953d35c64685": {
+"lang": "en",
+"text": "Thus, an unjust dismissal, which the headmaster himself acknowledges, makes Joseph’s resentment understandable."
+},
+"33851c2f0e4ff8c3": {
+"lang": "fr",
+"text": "Toutefois, il est tout aussi clair que rien ne peut excuser ce que Joseph fait aux enfants juifs."
+},
+"d922f42f1afa873b": {
+"lang": "en",
+"text": "However, it is just as clear that nothing can excuse what Joseph does to the Jewish children."
+},
+"0ab51de950b14519": {
+"lang": "fr",
+"text": "Qui plus est, le tort qu’il a subi n’a aucune commune mesure avec celui qu’il inflige."
+},
+"8db07c5b3195d66c": {
+"lang": "en",
+"text": "What is more, the wrong he has suffered is out of all proportion to the one he inflicts."
+},
+"0a0a67278a2ececd": {
+"lang": "fr",
+"text": "On le voit clairement lorsque Joseph, à côté d’un soldat allemand, lance à Julien : « C’est que des juifs »."
+},
+"549331655604e0a1": {
+"lang": "en",
+"text": "We see this clearly when Joseph, beside a German soldier, says to Julien: “They’re only Jews”."
+},
+"fb69bfc898a3ff15": {
+"lang": "fr",
+"text": "Or, ces mots réduisent à une catégorie des enfants qu’il côtoie chaque jour."
+},
+"3da02f7151e6b63a": {
+"lang": "en",
+"text": "Now, these words reduce to a category children whom he sees every day."
+},
+"a3d60e41c9edca2f": {
+"lang": "fr",
+"text": "Tout laisse penser qu’il est le dénonciateur du collège."
+},
+"a77d21bfc544e52a": {
+"lang": "en",
+"text": "Everything suggests that he is the one who denounced the school."
+},
+"c30821c8b07ca67c": {
+"lang": "fr",
+"text": "Cela n’enlève rien à sa souffrance, mais trois enfants innocents et le prêtre qui les protégeait meurent dans les camps."
+},
+"7b23142aa4787d70": {
+"lang": "en",
+"text": "This takes nothing away from his suffering, but three innocent children and the priest who protected them die in the camps."
+},
+"a42c58fc7800c13b": {
+"lang": "fr",
+"text": "Il est donc clair que son malheur explique sa faute sans jamais l’effacer."
+},
+"d55deae4c01873ae": {
+"lang": "en",
+"text": "It is therefore clear that his misfortune explains his wrong without ever wiping it out."
+},
+"ade32ebb4b67d95f": {
+"lang": "fr",
+"text": "Pour conclure, les humiliations subies et un renvoi injuste rendent les actions de Joseph compréhensibles."
+},
+"40caeee6e00699ac": {
+"lang": "en",
+"text": "To conclude, the humiliations he has suffered and an unjust dismissal make Joseph’s actions understandable."
+},
+"a8dfbd793095010a": {
+"lang": "fr",
+"text": "Elles restent pourtant impardonnables, car les trois enfants juifs et le Père Jean ne reviendront jamais."
+},
+"91d9100500f0d079": {
+"lang": "en",
+"text": "Yet they remain unforgivable, because the three Jewish children and Father Jean will never come back."
+},
+"e7b8b3786eba8c8d": {
+"lang": "fr",
+"text": "Comprendre Joseph, ce n’est pas lui pardonner."
+},
+"7b28c8c468c08faa": {
+"lang": "en",
+"text": "To understand Joseph is not to forgive him."
+},
 "ff6fbbeef3e9d4f9": {
 "lang": "fr",
 "text": "Dans la mesure où le père Jean cache des enfants juifs, on pourrait s’attendre à ce qu’il n’inspire qu’une réaction au spectateur."
@@ -9561,421 +10369,373 @@
 "lang": "en",
 "text": "This path is not straight, but it leads to friendship."
 },
-"a69fc5ab32118451": {
+"16cb9f2365fbaaa1": {
 "lang": "fr",
-"text": "Il serait trop simpliste d’affirmer que, pour Julien, ce film se résume à un Au Revoir l’Enfance."
+"text": "Dans la mesure où Saïd est le comique du trio, on pourrait s’attendre à ce que le spectateur ne voie en lui qu’un personnage amusant."
 },
-"1d338890a1461475": {
+"fc574c9982fff5bd": {
 "lang": "en",
-"text": "It would be too simplistic to claim that, for Julien, this film comes down to an Au Revoir l’Enfance."
+"text": "Given that Saïd is the comedian of the trio, one might expect the viewer to see in him only an amusing character."
 },
-"b3926ee858c43b98": {
+"4377e2b4a7fe8fc2": {
 "lang": "fr",
-"text": "Certes, Julien y quitte bel et bien l’enfance ; toutefois, les autres adieux, plus tragiques, comptent davantage."
+"text": "Pourtant, les réactions qu’il suscite sont plus variées : on rit avec lui, on l’estime pour son rôle de médiateur, puis on le plaint."
 },
-"631bd756d71b6904": {
+"2b82b54d9a52f4f9": {
 "lang": "en",
-"text": "Admittedly, Julien does leave childhood behind in it; however, the other farewells, more tragic, matter more."
+"text": "Yet the reactions he provokes are more varied: we laugh with him, we respect him for his role as a peacemaker, then we pity him."
 },
-"aa9110eabb64ed6d": {
+"023b187681714686": {
 "lang": "fr",
-"text": "Voyons d’abord l’enfant du début, puis sa prise de conscience, enfin les adieux qui dépassent son enfance."
+"text": "D’emblée, il convient de se concentrer sur le rire que Saïd provoque chez le spectateur."
 },
-"950fe2c1c8866741": {
+"897c1911ec9bf0a7": {
 "lang": "en",
-"text": "Let us look first at the child of the opening, then his awakening, and finally the farewells that go beyond his childhood."
+"text": "From the outset, we should concentrate on the laughter that Saïd provokes in the viewer."
 },
-"4563df91afb592cd": {
+"8ca76877ba9351a5": {
 "lang": "fr",
-"text": "Tout d’abord, Julien est encore, au début du film, un enfant qui n’est pas prêt à grandir."
+"text": "De fait, c’est lui qui apporte au film bon nombre de ses moments de détente."
 },
-"1d674cdbdb03757a": {
+"a749744e0b9d9efc": {
 "lang": "en",
-"text": "First of all, at the start of the film Julien is still a child who is not ready to grow up."
+"text": "Indeed, he is the one who brings the film a good many of its lighter moments."
 },
-"dfd651d0e02693f2": {
+"9e3a11dd15635537": {
 "lang": "fr",
-"text": "De fait, il prétend détester ses parents, mais il s’accroche à sa mère de toutes ses forces."
+"text": "Penchons-nous sur la scène où Vinz lui rase presque la tête, un revolver posé sur le lavabo."
 },
-"90cd104dc40c8151": {
+"9f720e044ee1cd43": {
 "lang": "en",
-"text": "Indeed, he claims to hate his parents, but he clings to his mother with all his strength."
+"text": "Let us look at the scene in which Vinz almost shaves his head, a revolver lying on the washbasin."
 },
-"90eb94dbb2465a1b": {
+"92f7e90902a4c4a7": {
 "lang": "fr",
-"text": "Prenons l’exemple de la gare : Julien déclare « Je ne pleure pas », puis se jette contre sa mère."
+"text": "Ce qui frappe, c’est que, entre deux plaisanteries, Saïd demande à son ami s’il va vraiment « fumer un flic » si Abdel meurt."
 },
-"9ef4dc42a0d4039c": {
+"93feb2320fbdeef8": {
 "lang": "en",
-"text": "Let us take the example of the station: Julien declares “I’m not crying”, then throws himself against his mother."
+"text": "What is striking is that, between two jokes, Saïd asks his friend whether he is really going to “bump off a cop” if Abdel dies."
 },
-"ac2f665789c382b3": {
+"14769468ebf7947e": {
 "lang": "fr",
-"text": "À travers ces mots, il joue au dur, mais le gros plan sur leur étreinte les dément."
+"text": "Non seulement on sourit de sa tête presque rasée, mais on mesure aussi, grâce à sa question, le danger que représente l’arme."
 },
-"bdda33c5c6c74946": {
+"b29d895be2c5741a": {
 "lang": "en",
-"text": "Through these words, he plays the tough guy, but the close-up on their embrace belies them."
+"text": "Not only do we smile at his almost shaven head, but we also measure, thanks to his question, the danger that the weapon represents."
 },
-"0bf8f358b89d2417": {
+"cb5dd33a064ca54a": {
 "lang": "fr",
-"text": "Bien qu’il se dise insensible, il pleure dans le train, derrière la vitre, en voyant la trace de rouge qu’elle a laissée sur sa joue."
+"text": "Ainsi, la première réaction du spectateur envers Saïd est un rire mêlé d’inquiétude."
 },
-"4386d3d88fe30b06": {
+"948ed776661af4d5": {
 "lang": "en",
-"text": "Although he claims to be unfeeling, he cries in the train, behind the window, on seeing the trace of red that she left on his cheek."
+"text": "Thus the viewer’s first reaction to Saïd is laughter mixed with unease."
 },
-"078aece67bfb65e7": {
+"051380e6c177aafa": {
 "lang": "fr",
-"text": "Il est donc clair qu’au début du film, l’enfance de Julien est bien réelle."
+"text": "Un deuxième aspect mérite d’être souligné : l’estime qu’inspire son rôle de médiateur."
 },
-"b236975fa179912d": {
+"7cb0d9f5f443201e": {
 "lang": "en",
-"text": "It is therefore clear that at the start of the film, Julien’s childhood is very real."
+"text": "A second aspect deserves to be stressed: the respect that his role as a peacemaker inspires."
 },
-"52b5e794045b631c": {
+"f1c2299f6f751c32": {
 "lang": "fr",
-"text": "Ensuite, l’amitié pour Bonnet fait entrer Julien dans le monde des adultes."
+"text": "En effet, bien qu’il paraisse insouciant, c’est souvent lui qui s’interpose quand la tension monte."
 },
-"0f979c7a7a70cf18": {
+"4e565e11d07ff55f": {
 "lang": "en",
-"text": "Next, his friendship with Bonnet brings Julien into the adult world."
+"text": "Indeed, although he seems carefree, he is often the one who steps in when the tension rises."
 },
-"5fff610ff01db7f2": {
+"99b694fcc188d684": {
 "lang": "fr",
-"text": "En effet, c’est à travers lui que Julien découvre la persécution."
+"text": "Il suffit de considérer la scène de l’hôpital pour s’en rendre compte : sans doute de peur que Vinz ne sorte son arme, Saïd lui coupe la parole."
 },
-"20f9254b4fc06cd4": {
+"b316b6284d721c96": {
 "lang": "en",
-"text": "Indeed, it is through him that Julien discovers persecution."
+"text": "One need only consider the hospital scene to realise it: no doubt for fear that Vinz might pull out his weapon, Saïd cuts him off."
 },
-"552a3f14002b56fb": {
+"a71630129865ecbf": {
 "lang": "fr",
-"text": "Songeons à la scène du restaurant, où Julien demande à sa mère : « On n’est pas juifs, nous ? »"
+"text": "Il provoque alors le vieux policier, qui l’embarque comme « le chef »."
 },
-"1a5cf049542bd952": {
+"a94b723b00e26975": {
 "lang": "en",
-"text": "Let us think of the restaurant scene, where Julien asks his mother: “We’re not Jewish, are we?”"
+"text": "He then provokes the old policeman, who takes him away as “the leader”."
 },
-"f7f388f6bf0030f0": {
+"cdcd512808f6b438": {
 "lang": "fr",
-"text": "Ce que de telles paroles trahissent, c’est une conscience qui s’éveille."
+"text": "Si Saïd n’avait pas détourné l’attention, Vinz aurait peut-être sorti son revolver."
 },
-"dd4f09da6c09126d": {
+"52fd4b98fd3771fd": {
 "lang": "en",
-"text": "What such words betray is a conscience that is awakening."
+"text": "Had Saïd not diverted attention, Vinz might well have pulled out his revolver."
 },
-"25448588b39d591b": {
+"51ff402a8700959a": {
 "lang": "fr",
-"text": "Peut-être Julien devine-t-il que la persécution peut aussi le toucher."
+"text": "On comprend dès lors pourquoi le spectateur peut réagir envers Saïd avec respect."
 },
-"72d7987992bd5e7f": {
+"32a603faa353ef65": {
 "lang": "en",
-"text": "Perhaps Julien guesses that persecution can touch him too."
+"text": "One can therefore understand why the viewer may react to Saïd with respect."
 },
-"42e7d5c55d757967": {
+"e0cb40f099ee59dd": {
 "lang": "fr",
-"text": "Devant Muller, le plan sur Julien, Bonnet à l’arrière-plan, montre qu’un seul regard suffit ensuite à lui ôter toute innocence."
+"text": "Reste à examiner la pitié que suscite Saïd."
 },
-"e380b18108db1c6b": {
+"a2e9206166ae4ca2": {
 "lang": "en",
-"text": "In front of Muller, the shot on Julien, Bonnet in the background, shows that a single glance is then enough to strip him of all innocence."
+"text": "It remains to examine the pity that Saïd arouses."
 },
-"5fe6f81f394a056b": {
+"465dbb8778752b55": {
 "lang": "fr",
-"text": "Ainsi, pour Julien, l’enfance s’achève dans la découverte de la violence des adultes."
+"text": "Qui plus est, il subit la violence policière avant d’en être le témoin."
 },
-"b4add9205f685f22": {
+"d9c6d86cd42f569d": {
 "lang": "en",
-"text": "Thus, for Julien, childhood ends in the discovery of the violence of adults."
+"text": "What is more, he suffers police violence before becoming a witness to it."
 },
-"e1756f453ab20c40": {
+"fc36abf0bf531535": {
 "lang": "fr",
-"text": "Toutefois, il est tout aussi clair que ce titre serait trop étroit pour le film."
+"text": "Prenons l’exemple de la salle d’interrogatoire : menotté à sa chaise comme Hubert, il y est insulté et frappé par des policiers ivres."
 },
-"34c0c25e57eb9dd5": {
+"c58216bde170e9bd": {
 "lang": "en",
-"text": "However, it is just as clear that this title would be too narrow for the film."
+"text": "Let us take the example of the interrogation room: handcuffed to his chair like Hubert, he is insulted and struck there by drunken policemen."
 },
-"5d953d52699b9582": {
+"30d26bfdcf6e887e": {
 "lang": "fr",
-"text": "Qui plus est, les véritables adieux du film s’adressent à ceux qui disparaissent."
+"text": "Cela est d’autant plus frappant que le film s’ouvre sur la bavure dont Abdel a été victime en garde à vue."
 },
-"72b4be55b28b394d": {
+"03f2cd900d38c62d": {
 "lang": "en",
-"text": "What is more, the film’s real farewells are addressed to those who disappear."
+"text": "This is all the more striking because the film opens on the blunder of which Abdel was the victim in police custody."
 },
-"dd713138cbfdf66a": {
+"d15eb68ce5feb8d8": {
 "lang": "fr",
-"text": "Le meilleur exemple en est le départ du Père Jean, qui lance : « Au revoir, les enfants ! »"
+"text": "Dans la dernière scène, Saïd ferme les yeux et l’image devient noire : le spectateur partage alors sa peur."
 },
-"fcd171f00da8b83d": {
+"c67cd58e960fef2e": {
 "lang": "en",
-"text": "The best example is Father Jean’s departure, as he calls out: “Goodbye, children!”"
+"text": "In the last scene, Saïd closes his eyes and the screen goes black: the viewer then shares his fear."
 },
-"479236833f76776e": {
+"8b0a6868a693e85d": {
 "lang": "fr",
-"text": "Si l’on compare avec Julien, dont la vie continue, ces quatre vies s’interrompent brutalement."
+"text": "Il est donc clair que la réaction du spectateur envers Saïd devient, à la fin, de la pitié."
 },
-"e2957fe15e6e4ea3": {
+"a9acdf061d605e1c": {
 "lang": "en",
-"text": "If we compare with Julien, whose life goes on, these four lives are brutally cut short."
+"text": "It is therefore clear that the viewer’s reaction to Saïd becomes, in the end, one of pity."
 },
-"98c3202d9f22a05a": {
+"60784b6776b88beb": {
 "lang": "fr",
-"text": "Il n’en reste pas moins que, sur son visage d’enfant, une voix d’adulte promet de se rappeler « chaque seconde » de ce matin."
+"text": "Pour conclure, les réactions d’un spectateur envers Saïd évoluent au fil du film."
 },
-"15ecd43ba19f0a62": {
+"7fa0d30f1e768d27": {
 "lang": "en",
-"text": "The fact remains that, over his child’s face, an adult voice promises to remember “every second” of that morning."
+"text": "To conclude, a viewer’s reactions to Saïd change in the course of the film."
 },
-"5378e582a7bfeda8": {
+"00f96bff067dafa3": {
 "lang": "fr",
-"text": "Il y a quelque chose de bouleversant dans ce contraste entre le visage et la voix."
+"text": "On rit d’abord de ses plaisanteries, on respecte ensuite celui qui apaise ses amis, et l’on plaint enfin le témoin impuissant."
 },
-"c5bc3838cb7a6532": {
+"701cac72bf8183db": {
 "lang": "en",
-"text": "There is something deeply moving in this contrast between the face and the voice."
+"text": "We first laugh at his jokes, we then respect the one who calms his friends, and finally we pity the helpless witness."
 },
-"49faf7785d9b69f4": {
+"03dbb6be076fce2b": {
 "lang": "fr",
-"text": "Cette fin n’a donc rien d’un simple adieu à l’enfance."
+"text": "Ainsi, loin d’être simplement le comique du trio, Saïd est aussi son médiateur et son témoin."
 },
-"b44d0c4635211580": {
+"00c059c32e0d552a": {
 "lang": "en",
-"text": "This ending is therefore nothing like a simple farewell to childhood."
+"text": "Thus, far from being simply the comedian of the trio, Saïd is also its peacemaker and its witness."
 },
-"92ea8f67af311f9c": {
+"8f12a3bd4658e230": {
 "lang": "fr",
-"text": "Pour conclure, si le film marque la fin de l’enfance de Julien, il n’en demeure pas moins que l’adieu s’adresse d’abord à ceux qui disparaissent."
+"text": "Mathieu Kassovitz a dit que La Haine est « un film contre les flics », et la mort de Vinz, tué par un policier, semble lui donner raison."
 },
-"e6ea6155c07b0c5c": {
+"0997ecb9e32cda5a": {
 "lang": "en",
-"text": "To conclude, while the film marks the end of Julien’s childhood, the fact remains that the farewell is addressed first of all to those who disappear."
+"text": "Mathieu Kassovitz said that La Haine is “a film against the cops”, and the death of Vinz, killed by a policeman, seems to prove him right."
 },
-"8de84af8c6f712b0": {
+"5582e3b87f18b78e": {
 "lang": "fr",
-"text": "Au Revoir l’Enfance exprimerait donc une vérité, mais une vérité partielle."
+"text": "Certes, la brutalité policière y est dénoncée avec force ; toutefois, le film montre aussi des policiers humains et la violence des jeunes eux-mêmes."
 },
-"72e1c30542dc4d7c": {
+"b6d1c07f19826201": {
 "lang": "en",
-"text": "Au Revoir l’Enfance would therefore express a truth, but a partial one."
+"text": "Admittedly, police brutality is forcefully denounced in it; however, the film also shows human policemen and the violence of the young men themselves."
 },
-"8cc3db0c5d1ff934": {
+"af477df1c1813a13": {
 "lang": "fr",
-"text": "Julien grandit ; les autres disparaissent."
+"text": "Je soutiendrais donc que ce commentaire n’est justifié qu’en partie."
 },
-"e27753d556ff1c49": {
+"abe5535b680e14a0": {
 "lang": "en",
-"text": "Julien grows up; the others disappear."
+"text": "I would therefore argue that this comment is only partly justified."
 },
-"f67cb92cea4a7b2c": {
+"afffc55420c46f81": {
 "lang": "fr",
-"text": "Il convient de se demander dans quelle mesure comprendre Joseph revient à lui pardonner."
+"text": "D’emblée, il convient de se concentrer sur la brutalité policière que le film dénonce."
 },
-"74263ba5a8418e61": {
+"040edc3ae0270dcb": {
 "lang": "en",
-"text": "We should ask to what extent understanding Joseph amounts to forgiving him."
+"text": "From the outset, we should concentrate on the police brutality that the film denounces."
 },
-"bc06806d45846d67": {
+"5b528ad1949ea183": {
 "lang": "fr",
-"text": "Certes, le mépris et l’injustice expliquent sa rancune ; toutefois, rien n’excuse ce qu’il fait aux enfants juifs."
+"text": "De fait, des policiers déclenchent le drame, de la bavure initiale au coup de feu final."
 },
-"22926c536d6b6180": {
+"9c4484118ebe54aa": {
 "lang": "en",
-"text": "Admittedly, contempt and injustice explain his resentment; however, nothing excuses what he does to the Jewish children."
+"text": "Indeed, policemen set off the tragedy, from the initial blunder to the final gunshot."
 },
-"adf4eb44adfbea6b": {
+"d19f32d5deb52aca": {
 "lang": "fr",
-"text": "Il faut donc distinguer expliquer et excuser : le mépris subi, l’injustice, puis la faute elle-même."
+"text": "Songeons à la dernière scène : le policier que Vinz a insulté le matin le gifle, puis pose son arme sur sa tempe."
 },
-"d7732feec4dc1a98": {
+"cd6950116b0ee326": {
 "lang": "en",
-"text": "We must therefore distinguish explaining from excusing: the contempt he suffers, the injustice, then the wrong itself."
+"text": "Let us think of the last scene: the policeman whom Vinz insulted in the morning slaps him, then puts his gun to his temple."
 },
-"4873b2e147285f36": {
+"0b27a5e134d19d5b": {
 "lang": "fr",
-"text": "Tout d’abord, il convient de considérer le mépris dont Joseph est constamment l’objet."
+"text": "Ce qui frappe, c’est la rancune : « tu m’insultes plus, là ? », lance-t-il, tandis qu’un collègue s’inquiète sans intervenir."
 },
-"a88599c62c211f1e": {
+"8a61393518a02fe2": {
 "lang": "en",
-"text": "First of all, we should consider the contempt of which Joseph is constantly the object."
+"text": "What is striking is the spite: “you’re not insulting me any more, are you?”, he says, while a colleague worries without intervening."
 },
-"dff1e5fe4022053b": {
+"3f88d7e9a51edd42": {
 "lang": "fr",
-"text": "De fait, il est humilié par les élèves comme par la cuisinière, qui le frappe."
+"text": "C’est en cela que le commentaire de Kassovitz paraît justifié : la violence policière ouvre et ferme l’engrenage."
 },
-"34257f069d640dd4": {
+"3f6b83c380a7514a": {
 "lang": "en",
-"text": "Indeed, he is humiliated by the pupils as well as by the cook, who hits him."
+"text": "It is in this that Kassovitz’s comment seems justified: police violence opens and closes the chain of events."
 },
-"54f0ff720b3b35bf": {
+"a001a140f7f30788": {
 "lang": "fr",
-"text": "C’est précisément cette idée que l’on observe lorsque des élèves le font tomber dans la boue chaque fois qu’il se relève."
+"text": "Toutefois, il est tout aussi clair que le film ne montre pas tous les policiers sous un jour hostile."
 },
-"ea79c41c22a480ea": {
+"7900644db3347bef": {
 "lang": "en",
-"text": "It is precisely this idea that we see when some pupils knock him down into the mud every time he gets up."
+"text": "However, it is just as clear that the film does not show all policemen in a hostile light."
 },
-"ea85fbf802c2adae": {
+"0baeff5675687f7f": {
 "lang": "fr",
-"text": "Ce que révèle cette scène, c’est qu’il se sent traité comme une bête : « Je suis pas un chien ! »"
+"text": "En effet, certains se montrent patients, voire courageux."
 },
-"f5b992dcff053127": {
+"6214fe6e78afdc71": {
 "lang": "en",
-"text": "What this scene reveals is that he feels treated like an animal: “I’m not a dog!”"
+"text": "Indeed, some of them prove patient, even courageous."
 },
-"327cf709fdf298f4": {
+"ab8b5a023c5932d5": {
 "lang": "fr",
-"text": "Plus tard, Mme Perrin le frappe, l’accusant de vol."
+"text": "Il suffit de considérer Samir pour s’en rendre compte : blessé par un coup de fusil, il s’interpose encore entre les jeunes et ses collègues."
 },
-"e4a33e0c16bfdfa4": {
+"f947b9d214806a59": {
 "lang": "en",
-"text": "Later, Mme Perrin hits him, accusing him of theft."
+"text": "You need only consider Samir to see this: wounded by a gunshot, he still steps in between the young men and his colleagues."
 },
-"26ca7ca74cfdd834": {
+"82c62cb7f6f62f95": {
 "lang": "fr",
-"text": "Cela est d’autant plus frappant que ces élèves, selon le Père Jean, viennent « de familles aisées »."
+"text": "Il assure que la plupart des policiers sont là « pour vous protéger », mais Hubert lui répond : « Qui nous protège de vous ? »"
 },
-"5a891cb86f8b9dbb": {
+"31394877e79c9b3d": {
 "lang": "en",
-"text": "This is all the more striking because these pupils, according to Father Jean, come “from well-off families”."
+"text": "He insists that most policemen are there “to protect you”, but Hubert answers: “Who protects us from you?”"
 },
-"e75b6dfb5fc657d2": {
+"135e1462326df784": {
 "lang": "fr",
-"text": "C’est en cela que ses actes sont compréhensibles : ils naissent de l’humiliation."
+"text": "Cette question reste sans réponse, mais le film laisse à Samir le temps de plaider sa cause."
 },
-"d9c3bde865aee02a": {
+"828d9b73abcd2b42": {
 "lang": "en",
-"text": "It is in this that his actions are understandable: they are born of humiliation."
+"text": "That question goes unanswered, but the film gives Samir time to plead his case."
 },
-"fdc63c1f8628ece1": {
+"8434fe458822ae86": {
 "lang": "fr",
-"text": "De plus, il est essentiel de garder à l’esprit que son renvoi est injuste, comme le reconnaît le Père Jean."
+"text": "Ainsi, il serait réducteur de ne voir en La Haine qu’un film « contre les flics »."
 },
-"b308885a0eb2e8bb": {
+"91e084f76ebeb86a": {
 "lang": "en",
-"text": "Moreover, it is essential to bear in mind that his dismissal is unjust, as Father Jean himself admits."
+"text": "Thus it would be reductive to see in La Haine only a film “against the cops”."
 },
-"160e9fb179345e11": {
+"77e0e6394cb6be78": {
 "lang": "fr",
-"text": "En effet, seul Joseph perd sa place, alors que les élèves sont seulement privés de sortie."
+"text": "Reste à examiner la violence des jeunes eux-mêmes."
 },
-"917e2b19459841a6": {
+"fb889d6dfd620a78": {
 "lang": "en",
-"text": "Indeed, only Joseph loses his job, whereas the pupils are merely forbidden to go out."
+"text": "It remains to examine the violence of the young men themselves."
 },
-"89fb0f3462a2f0a9": {
+"f5165b35f6c53e55": {
 "lang": "fr",
-"text": "Le meilleur exemple que l’on puisse en donner est celui de son bureau, où il avoue : « je commets une injustice »."
+"text": "En effet, non seulement Vinz menace de tuer un policier, mais Hubert frappe aussi un CRS."
 },
-"e4efecab8c3c15e3": {
+"f12f519e6972b157": {
 "lang": "en",
-"text": "The best example one can give of this is that of his office, where he admits: “I am committing an injustice”."
+"text": "Indeed, not only does Vinz threaten to kill a policeman, but Hubert also strikes a riot policeman."
 },
-"46fd72c58ee54131": {
+"23eb26a2151ae9c2": {
 "lang": "fr",
-"text": "Or, Joseph, qui n’a « même pas où coucher », proteste : « C’est pas juste »."
+"text": "Prenons l’exemple de la cave : Vinz braque son arme sur un CRS, et Hubert l’assomme de peur que Vinz ne tire."
 },
-"66fd3bdd7f14d071": {
+"9af1edd928c3dc43": {
 "lang": "en",
-"text": "Now, Joseph, who has “nowhere even to sleep”, protests: “It’s not fair”."
+"text": "Let us take the example of the cellar: Vinz points his gun at a riot policeman, and Hubert knocks the man out for fear that Vinz may fire."
 },
-"f92de57362b7c7cf": {
+"2aec6f0a7dcbf045": {
 "lang": "fr",
-"text": "Le directeur, lui, semble regretter sa décision, depuis la porte de son bureau : ce détail est loin d’être anodin."
+"text": "Vinz l’avoue dans le RER : si Hubert n’avait pas bougé, il aurait tiré sans hésiter."
 },
-"f4b5aec5a281b745": {
+"7c74d125c7f117c6": {
 "lang": "en",
-"text": "The headmaster, for his part, seems to regret his decision, from the doorway of his office: this detail is far from insignificant."
+"text": "Vinz admits it on the RER: had Hubert not moved, he would have fired without hesitating."
 },
-"e1ab9b73d58f2743": {
+"23e48115d8687909": {
 "lang": "fr",
-"text": "Ainsi, un renvoi injuste, dont le directeur lui-même convient, rend la rancune de Joseph compréhensible."
+"text": "Hubert résume la leçon du film : « la haine attire la haine »."
 },
-"3fac953d35c64685": {
+"bed4b90006c56d8e": {
 "lang": "en",
-"text": "Thus, an unjust dismissal, which the headmaster himself acknowledges, makes Joseph’s resentment understandable."
+"text": "Hubert sums up the lesson of the film: “hatred breeds hatred”."
 },
-"33851c2f0e4ff8c3": {
+"8d685457915965ce": {
 "lang": "fr",
-"text": "Toutefois, il est tout aussi clair que rien ne peut excuser ce que Joseph fait aux enfants juifs."
+"text": "C’est en cela que ce commentaire n’est justifié qu’en partie : le film accuse moins la police que l’engrenage où chacun nourrit la haine de l’autre."
 },
-"d922f42f1afa873b": {
+"8bcdeb3ffb9474b2": {
 "lang": "en",
-"text": "However, it is just as clear that nothing can excuse what Joseph does to the Jewish children."
+"text": "It is in this that this comment is only partly justified: the film accuses the police less than the chain of events in which each feeds the other’s hatred."
 },
-"0ab51de950b14519": {
+"34f870053a64cd44": {
 "lang": "fr",
-"text": "Qui plus est, le tort qu’il a subi n’a aucune commune mesure avec celui qu’il inflige."
+"text": "Pour conclure, le commentaire de Kassovitz n’est justifié qu’en partie."
 },
-"8db07c5b3195d66c": {
+"4724176f3540148c": {
 "lang": "en",
-"text": "What is more, the wrong he has suffered is out of all proportion to the one he inflicts."
+"text": "To conclude, Kassovitz’s comment is only partly justified."
 },
-"0a0a67278a2ececd": {
+"ce6b90678f4e43bc": {
 "lang": "fr",
-"text": "On le voit clairement lorsque Joseph, à côté d’un soldat allemand, lance à Julien : « C’est que des juifs »."
+"text": "La Haine dénonce la violence policière sans condamner tous les policiers, et elle montre aussi la violence des jeunes."
 },
-"549331655604e0a1": {
+"814016740981baa0": {
 "lang": "en",
-"text": "We see this clearly when Joseph, beside a German soldier, says to Julien: “They’re only Jews”."
+"text": "La Haine denounces police violence without condemning all policemen, and it also shows the violence of the young men."
 },
-"fb69bfc898a3ff15": {
+"6f0ea1f9a8af2c3e": {
 "lang": "fr",
-"text": "Or, ces mots réduisent à une catégorie des enfants qu’il côtoie chaque jour."
+"text": "En dernière analyse, c’est moins un film contre les flics qu’un film contre la haine."
 },
-"3da02f7151e6b63a": {
+"76bea73eefd5806d": {
 "lang": "en",
-"text": "Now, these words reduce to a category children whom he sees every day."
-},
-"a3d60e41c9edca2f": {
-"lang": "fr",
-"text": "Tout laisse penser qu’il est le dénonciateur du collège."
-},
-"a77d21bfc544e52a": {
-"lang": "en",
-"text": "Everything suggests that he is the one who denounced the school."
-},
-"c30821c8b07ca67c": {
-"lang": "fr",
-"text": "Cela n’enlève rien à sa souffrance, mais trois enfants innocents et le prêtre qui les protégeait meurent dans les camps."
-},
-"7b23142aa4787d70": {
-"lang": "en",
-"text": "This takes nothing away from his suffering, but three innocent children and the priest who protected them die in the camps."
-},
-"a42c58fc7800c13b": {
-"lang": "fr",
-"text": "Il est donc clair que son malheur explique sa faute sans jamais l’effacer."
-},
-"d55deae4c01873ae": {
-"lang": "en",
-"text": "It is therefore clear that his misfortune explains his wrong without ever wiping it out."
-},
-"ade32ebb4b67d95f": {
-"lang": "fr",
-"text": "Pour conclure, les humiliations subies et un renvoi injuste rendent les actions de Joseph compréhensibles."
-},
-"40caeee6e00699ac": {
-"lang": "en",
-"text": "To conclude, the humiliations he has suffered and an unjust dismissal make Joseph’s actions understandable."
-},
-"a8dfbd793095010a": {
-"lang": "fr",
-"text": "Elles restent pourtant impardonnables, car les trois enfants juifs et le Père Jean ne reviendront jamais."
-},
-"91d9100500f0d079": {
-"lang": "en",
-"text": "Yet they remain unforgivable, because the three Jewish children and Father Jean will never come back."
-},
-"e7b8b3786eba8c8d": {
-"lang": "fr",
-"text": "Comprendre Joseph, ce n’est pas lui pardonner."
-},
-"7b28c8c468c08faa": {
-"lang": "en",
-"text": "To understand Joseph is not to forgive him."
+"text": "In the final analysis, it is less a film against the cops than a film against hatred."
 },
 "4b180dbc3367377e": {
 "lang": "fr",
@@ -10176,22 +10936,6 @@
 "0a94d5467ab28bdd": {
 "lang": "en",
 "text": "Indeed, his jokes sometimes bring out what the other two dare not say."
-},
-"9e3a11dd15635537": {
-"lang": "fr",
-"text": "Penchons-nous sur la scène où Vinz lui rase presque la tête, un revolver posé sur le lavabo."
-},
-"9f720e044ee1cd43": {
-"lang": "en",
-"text": "Let us look at the scene in which Vinz almost shaves his head, a revolver lying on the washbasin."
-},
-"92f7e90902a4c4a7": {
-"lang": "fr",
-"text": "Ce qui frappe, c’est que, entre deux plaisanteries, Saïd demande à son ami s’il va vraiment « fumer un flic » si Abdel meurt."
-},
-"93feb2320fbdeef8": {
-"lang": "en",
-"text": "What is striking is that, between two jokes, Saïd asks his friend whether he is really going to “bump off a cop” if Abdel dies."
 },
 "dc468061eebb5fc3": {
 "lang": "fr",
@@ -12553,10 +13297,6 @@
 "lang": "en",
 "text": "What this scene reveals is that violence has become a game, since the policemen joke about what the “manual” forbids."
 },
-"30d26bfdcf6e887e": {
-"lang": "fr",
-"text": "Cela est d’autant plus frappant que le film s’ouvre sur la bavure dont Abdel a été victime en garde à vue."
-},
 "ebf733458938876e": {
 "lang": "en",
 "text": "It is all the more striking that the film opens on the blunder of which Abdel was the victim in police custody."
@@ -12840,3054 +13580,6 @@
 "7885777d8cb26165": {
 "lang": "en",
 "text": "Exclusion is therefore not only a matter of place: it is also played out in looks and in words."
-},
-"3a2ded72f4c2bffe": {
-"lang": "fr",
-"text": "Répétée comme un refrain tout au long du film, la formule « jusqu’ici tout va bien » semble résumer La Haine."
-},
-"b430934536c649f8": {
-"lang": "en",
-"text": "Repeated like a refrain throughout the film, the formula “jusqu’ici tout va bien” seems to sum up La Haine."
-},
-"cb49a4dec3da15d9": {
-"lang": "fr",
-"text": "Certes, le temps qui passe et le destin inéluctable lui donnent raison ; toutefois, il serait trop simpliste d’affirmer que tout va « bien »."
-},
-"b71fa7dc3a1918d5": {
-"lang": "en",
-"text": "Admittedly, the passing of time and inevitable fate prove it right; however, it would be far too simplistic to claim that all is going “well”."
-},
-"02432e7b5048a5fb": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer l’importance du temps qui passe dans le film."
-},
-"0b74836838cbd9f8": {
-"lang": "en",
-"text": "First of all, we should consider the importance of the passing of time in the film."
-},
-"4bba55f2f286b345": {
-"lang": "fr",
-"text": "De fait, comme dans une pièce classique, l’action tient en une journée, de 10 h 38 à six heures."
-},
-"f702b5180288aaf3": {
-"lang": "en",
-"text": "Indeed, as in a classical play, the action takes place within a single day, from 10.38 to six o’clock."
-},
-"dec59589f888b8c3": {
-"lang": "fr",
-"text": "Le meilleur exemple en est l’heure affichée à l’écran après chaque changement de lieu."
-},
-"e877e48b83c72681": {
-"lang": "en",
-"text": "The best example is the time displayed on screen after each change of place."
-},
-"6cf2e026f274b3d6": {
-"lang": "fr",
-"text": "Ce détail est loin d’être anodin : rythmés par une trotteuse, ces plans transforment le « jusqu’ici » en compte à rebours."
-},
-"13b7910baa4e13be": {
-"lang": "en",
-"text": "This detail is far from insignificant: set to the ticking of a second hand, these shots turn the “jusqu’ici” into a countdown."
-},
-"cd46a4502bb96395": {
-"lang": "fr",
-"text": "Si Kassovitz n’avait pas ponctué le film de ces plans, le « jusqu’ici » aurait paru bien plus lointain."
-},
-"7186e95dad962677": {
-"lang": "en",
-"text": "If Kassovitz had not punctuated the film with these shots, the “jusqu’ici” would have seemed far more remote."
-},
-"c96c6f2dfbec4ac8": {
-"lang": "fr",
-"text": "Ainsi, le temps qui passe résume bien le film."
-},
-"3fab2513a6ed3879": {
-"lang": "en",
-"text": "Thus, the passing of time sums the film up well."
-},
-"7486eb52441b7ec3": {
-"lang": "fr",
-"text": "En outre, la chute que la formule évoque est inéluctable."
-},
-"7f42695936e1f1e2": {
-"lang": "en",
-"text": "Moreover, the fall that the formula evokes is inevitable."
-},
-"87dc823d7e8f0390": {
-"lang": "fr",
-"text": "En effet, le film présente un monde où les destins semblent écrits d’avance."
-},
-"40647ea53443e238": {
-"lang": "en",
-"text": "Indeed, the film presents a world in which destinies seem written in advance."
-},
-"3ce0dd232397c0a5": {
-"lang": "fr",
-"text": "Le meilleur exemple que l’on puisse en donner est celui de Samir : un jeune policier « plein de bonne volonté » ne tient pas un mois dans la cité, et Saïd ajoute qu’un Arabe ne tient pas une heure au commissariat."
-},
-"8d547d2245ff08f6": {
-"lang": "en",
-"text": "The best example one can give is that of Samir: a young policeman “full of goodwill” does not last a month in the estate, and Saïd adds that an Arab does not last an hour in a police station."
-},
-"68f9a103d2f8e7e6": {
-"lang": "fr",
-"text": "Ce que révèle cette scène, c’est qu’un destin social pèse sur chacun."
-},
-"2c45c071b6edb944": {
-"lang": "en",
-"text": "What this scene reveals is that a social destiny weighs on everyone."
-},
-"f25dd79ecec54674": {
-"lang": "fr",
-"text": "Cela est d’autant plus frappant que non seulement Abdel meurt, mais Saïd aussi y échappe de peu, avant que Vinz et Hubert ne succombent."
-},
-"b6bac8a448e83ca8": {
-"lang": "en",
-"text": "This is all the more striking because not only does Abdel die, but Saïd too narrowly escapes the same fate, before Vinz and Hubert succumb."
-},
-"f06712a6ee71d77f": {
-"lang": "fr",
-"text": "Il est donc clair que la formule résume bien le film : seul l’atterrissage compte."
-},
-"7669a0f98408e710": {
-"lang": "en",
-"text": "It is therefore clear that the formula sums the film up well: only the landing matters."
-},
-"a8bf9e1e53b8f642": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que tout ne va pas « bien » dans la vie des trois amis."
-},
-"0a1995830e784c7c": {
-"lang": "en",
-"text": "However, it is just as clear that all is not “well” in the lives of the three friends."
-},
-"6e58e5bb754b881f": {
-"lang": "fr",
-"text": "Qui plus est, l’homme de l’anecdote ne répète ces mots que pour « se rassurer »."
-},
-"682c4bc335113c24": {
-"lang": "en",
-"text": "What is more, the man in the anecdote repeats these words only “to reassure himself”."
-},
-"0f427db2bf78dfc8": {
-"lang": "fr",
-"text": "Il suffit de penser à la salle de boxe d’Hubert, incendiée pendant les émeutes : il savait qu’elle allait « partir en fumée »."
-},
-"ea22575e221b245f": {
-"lang": "en",
-"text": "One need only think of Hubert’s boxing hall, burnt down during the riots: he knew it was going to “go up in smoke”."
-},
-"6ea7b961d74eccd1": {
-"lang": "fr",
-"text": "Malgré tout, les amis plaisantent sans cesse, de peur que le silence ne leur fasse mesurer leur désœuvrement."
-},
-"19772971ecbb35a9": {
-"lang": "en",
-"text": "Even so, the three friends joke constantly, for fear that silence should make them feel their idleness."
-},
-"549bf820e2f471e1": {
-"lang": "fr",
-"text": "Il est donc clair que la formule trompe : loin d’aller « bien », leur vie n’est qu’une attente."
-},
-"0663b01feba4f840": {
-"lang": "en",
-"text": "It is therefore clear that the formula deceives: far from going “well”, their lives are merely a waiting."
-},
-"90547c57b79fa0e4": {
-"lang": "fr",
-"text": "Pour conclure, la formule « jusqu’ici tout va bien » résume le film par le temps qui s’écoule et par une chute inéluctable."
-},
-"8881c657cada4e0c": {
-"lang": "en",
-"text": "To conclude, the formula “jusqu’ici tout va bien” sums up the film through the time that ticks away and through an inevitable fall."
-},
-"878db78447deff51": {
-"lang": "fr",
-"text": "Elle ne dit pourtant pas la vérité de leur vie, car rien n’y va « bien »."
-},
-"b866ec250dffc397": {
-"lang": "en",
-"text": "Yet it does not tell the truth of their lives, since nothing in them goes “well”."
-},
-"05c5194893dde209": {
-"lang": "fr",
-"text": "Le refrain rassure ; il ne guérit rien."
-},
-"0ea556f9727cfe7e": {
-"lang": "en",
-"text": "The refrain reassures; it cures nothing."
-},
-"17f5c0bf96672096": {
-"lang": "fr",
-"text": "Dans la mesure où la tragédie est un genre de rois et de destins, on pourrait s’attendre à ce qu’elle n’ait rien à voir avec La Haine."
-},
-"6e7ccf1bb33374c5": {
-"lang": "en",
-"text": "Given that tragedy is a genre of kings and destinies, one might expect it to have nothing to do with La Haine."
-},
-"6bb4eabe4a930f71": {
-"lang": "fr",
-"text": "Certes, les héros ne sont pas des rois ; toutefois, la mort, le destin et l’espoir en font bel et bien une tragédie moderne."
-},
-"ecf8f03683286f1a": {
-"lang": "en",
-"text": "Admittedly, the heroes are not kings; however, death, destiny and hope make it, without any doubt, a modern tragedy."
-},
-"21e8e3de6ac1f0be": {
-"lang": "fr",
-"text": "Tout d’abord, la mort apparaît comme la seule issue offerte aux personnages."
-},
-"2d7caab4636e9222": {
-"lang": "en",
-"text": "First of all, death appears as the only way out offered to the characters."
-},
-"26108dca27c600c5": {
-"lang": "fr",
-"text": "De fait, comme dans toute tragédie, le dénouement du film est funèbre."
-},
-"9916e42521e69fe9": {
-"lang": "en",
-"text": "Indeed, as in any tragedy, the film’s outcome is a funereal one."
-},
-"fcd8e3d027f3b300": {
-"lang": "fr",
-"text": "C’est notamment le cas lorsque la photographie d’Abdel s’affiche à la télévision et que les trois amis restent silencieux."
-},
-"77e55196a5cb6e7f": {
-"lang": "en",
-"text": "This is notably the case when Abdel’s photograph appears on the television and the three friends remain silent."
-},
-"ea2f846b1b917c84": {
-"lang": "fr",
-"text": "À l’aube, Vinz remet son revolver à Hubert, puis un policier l’abat ; un dernier coup de feu retentit, que l’on entend sans le voir."
-},
-"21dc983ef35287f9": {
-"lang": "en",
-"text": "At dawn, Vinz hands his revolver to Hubert, then a policeman shoots him dead; a last shot rings out, which one hears without seeing it."
-},
-"547a80144726943f": {
-"lang": "fr",
-"text": "Ce qui frappe, c’est que la mort d’Hubert n’existe que par ce son : privé d’image, le spectateur la ressent d’autant plus violemment."
-},
-"9573e21ead692702": {
-"lang": "en",
-"text": "What is striking is that Hubert’s death exists only through this sound: deprived of an image, the viewer feels it all the more violently."
-},
-"ab8399478ad9f887": {
-"lang": "fr",
-"text": "Ainsi, la mort, seule issue, rapproche ce film de la tragédie."
-},
-"774df41110948673": {
-"lang": "en",
-"text": "Thus death, the only way out, brings this film closer to tragedy."
-},
-"453ab85a3aba337a": {
-"lang": "fr",
-"text": "En outre, il ne faut pas perdre de vue que des forces sociales dépassent les personnages."
-},
-"debb463298470d3b": {
-"lang": "en",
-"text": "Moreover, we must not lose sight of the fact that social forces overwhelm the characters."
-},
-"eb8fdfc531a58e7f": {
-"lang": "fr",
-"text": "En effet, ces forces jouent ici le rôle que le destin tenait dans la tragédie classique."
-},
-"0fe4c5ef6c33ba80": {
-"lang": "en",
-"text": "Indeed, these forces play here the part that fate played in classical tragedy."
-},
-"ab98d31960483349": {
-"lang": "fr",
-"text": "On le voit clairement lorsque Hubert confie à sa mère : « Il faut que je parte d’ici » ; elle lui demande seulement de rapporter une baguette."
-},
-"6c88ab5e8ce192d7": {
-"lang": "en",
-"text": "This is clearly seen when Hubert tells his mother: “I have to get out of here”; she merely asks him to bring back a baguette."
-},
-"7eb48bcb328e320c": {
-"lang": "fr",
-"text": "À force de vouloir fuir, Hubert est pourtant rattrapé par sa condition : il finit par braquer son arme sur un policier."
-},
-"ea53373f9f5355f0": {
-"lang": "en",
-"text": "By dint of wanting to flee, Hubert is nevertheless caught up by his condition: he ends up aiming his gun at a policeman."
-},
-"8d41c59bffd9cf21": {
-"lang": "fr",
-"text": "L’homme qui tombe d’un immeuble, dont Hubert raconte l’histoire à deux reprises, symbolise cette pesanteur sociale."
-},
-"62b3300a4297dcb9": {
-"lang": "en",
-"text": "The man who falls from a building, whose story Hubert tells twice, symbolises this social gravity."
-},
-"520f033ea218a09e": {
-"lang": "fr",
-"text": "C’est en cela que ces forces prennent la place du destin tragique."
-},
-"24b522782ab93f79": {
-"lang": "en",
-"text": "This is why these forces take the place of tragic fate."
-},
-"7150b08ab4e49a0c": {
-"lang": "fr",
-"text": "En dernier lieu, l’espoir, élément moderne, ne saurait être sous-estimé."
-},
-"be4f3f9cf8ece388": {
-"lang": "en",
-"text": "Lastly, hope, a modern element, must not be underestimated."
-},
-"0a5c039626ab40c6": {
-"lang": "fr",
-"text": "Qui plus est, le film fait souvent sourire, ce qui l’éloigne des tragédies classiques."
-},
-"65d2bfb2661dd133": {
-"lang": "en",
-"text": "What is more, the film often makes us smile, which sets it apart from classical tragedies."
-},
-"f95df4582af0186c": {
-"lang": "fr",
-"text": "C’est précisément cette idée que l’on observe lorsque les trois amis réussissent à démarrer une voiture volée, puis se demandent : « Qui c’est qui sait conduire ? »"
-},
-"d1a9b124cef0c3a0": {
-"lang": "en",
-"text": "This is precisely the idea that we observe when the three friends manage to start a stolen car, then ask: “Who knows how to drive?”"
-},
-"6be9be9fdce1debb": {
-"lang": "fr",
-"text": "Ce qui frappe, c’est qu’une affection sincère les unit, d’emblée visible dans leurs rires partagés."
-},
-"a5b7f4e5568ae71e": {
-"lang": "en",
-"text": "What is striking is that a sincere affection unites them, visible from the outset in their shared laughter."
-},
-"bde83ea457833e5c": {
-"lang": "fr",
-"text": "Un tel jugement mérite néanmoins d’être nuancé : ces moments de répit ne font que rendre plus cruel le sort final des trois garçons."
-},
-"cc145ea4ca8affe8": {
-"lang": "en",
-"text": "Such a judgement nevertheless deserves to be qualified: these moments of respite only make the final fate of the three boys crueller."
-},
-"1b638578684df425": {
-"lang": "fr",
-"text": "On comprend dès lors pourquoi cette tragédie est moderne : l’espoir, absent des tragédies classiques, y rend la chute plus cruelle."
-},
-"98797d5bbb1b8848": {
-"lang": "en",
-"text": "We therefore understand why this tragedy is modern: hope, absent from classical tragedies, makes the fall crueller."
-},
-"79ccc39c3a786506": {
-"lang": "fr",
-"text": "Pour conclure, il apparaît donc que La Haine est une tragédie moderne : la mort y est la seule issue et des forces sociales y jouent le rôle du destin."
-},
-"b56d04ca3e8d948e": {
-"lang": "en",
-"text": "To conclude, it therefore appears that La Haine is a modern tragedy: death is the only way out and social forces play the part of fate."
-},
-"04f5d37961c71332": {
-"lang": "fr",
-"text": "Quant à l’espoir, il ne fait que renforcer la pitié du spectateur."
-},
-"0b18e8a83fe95a0e": {
-"lang": "en",
-"text": "As for hope, it only strengthens the viewer’s pity."
-},
-"52fe860fb800ecd8": {
-"lang": "fr",
-"text": "Il serait trop simpliste d’affirmer que Paris n’est, dans La Haine, qu’un simple décor pour la journée des trois amis."
-},
-"089ec8dda3ff0c86": {
-"lang": "en",
-"text": "It would be far too simplistic to claim that, in La Haine, Paris is merely a backdrop for the three friends’ day."
-},
-"d3f8a2e0337f14e9": {
-"lang": "fr",
-"text": "Elle est à la fois proche et lointaine, différente et déconcertante ; toutefois, elle se révèle plus accueillante que les héros ne le craignent."
-},
-"7772097cc69fd0a8": {
-"lang": "en",
-"text": "It is at once near and far, different and baffling; however, it proves more welcoming than the heroes fear."
-},
-"fd4bd4e73723a344": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer la distance ambiguë qui sépare Paris de la banlieue."
-},
-"4b6a449d20e6ef32": {
-"lang": "en",
-"text": "First of all, we should consider the ambiguous distance that separates Paris from the banlieue."
-},
-"305cab2d0378a741": {
-"lang": "fr",
-"text": "De fait, la capitale semble à la fois très lointaine et pourtant toute proche."
-},
-"d174bcdde54cabdd": {
-"lang": "en",
-"text": "Indeed, the capital seems at once very distant and yet very close."
-},
-"4ad676c376ebd14d": {
-"lang": "fr",
-"text": "Il suffit de penser à Darty, le receleur de la tour D, qui espère que l’on ira « brûler la capitale »."
-},
-"35d148eb16d6b420": {
-"lang": "en",
-"text": "One need only think of Darty, the fence of tower D, who hopes that someone will go and “burn the capital”."
-},
-"c2bfddd38edf5fa3": {
-"lang": "fr",
-"text": "Ce que de telles paroles trahissent, c’est une distance moins géographique qu’affective."
-},
-"4a151ef7ac5bef7c": {
-"lang": "en",
-"text": "What such words betray is a distance that is less geographical than emotional."
-},
-"368a9e8a9928f2e2": {
-"lang": "fr",
-"text": "Pourtant, bien que Paris paraisse inaccessible, les trois amis y vont en RER sans la moindre difficulté."
-},
-"c6ea7a1774cbd60d": {
-"lang": "en",
-"text": "Yet, although Paris seems out of reach, the three friends go there by RER without the slightest difficulty."
-},
-"e764f22e11cbb5da": {
-"lang": "fr",
-"text": "Il est donc clair que Paris est, dans ce film, une ville à la fois proche et lointaine."
-},
-"7ac33a9a2adf1ff4": {
-"lang": "en",
-"text": "It is therefore clear that Paris is, in this film, a city at once near and far."
-},
-"5f4062f471651b52": {
-"lang": "fr",
-"text": "De plus, il est essentiel de garder à l’esprit que Paris est un monde différent et déconcertant."
-},
-"2cff94701ef71235": {
-"lang": "en",
-"text": "Moreover, it is essential to bear in mind that Paris is a different and baffling world."
-},
-"a605b55727622120": {
-"lang": "fr",
-"text": "En effet, tout y diffère de la cité."
-},
-"02635dc7a2e30442": {
-"lang": "en",
-"text": "Indeed, everything there differs from the estate."
-},
-"b3b421b781f170f4": {
-"lang": "fr",
-"text": "Il suffit de considérer l’immense appartement qu’on prête à Astérix pour s’en rendre compte : il regorge d’objets de valeur et de tableaux."
-},
-"22a1d3600ecdd293": {
-"lang": "en",
-"text": "One need only consider the huge flat lent to Astérix to realise this: it is full of valuable objects and paintings."
-},
-"76abcb421a97c45c": {
-"lang": "fr",
-"text": "Si l’on compare avec l’appartement de Vinz, où règne un vacarme ininterrompu, ce lieu a quelque chose d’irréel."
-},
-"58636f97b7138dd6": {
-"lang": "en",
-"text": "If one compares it with Vinz’s flat, where there is a ceaseless din, this place has something unreal about it."
-},
-"98c0361ed29108d0": {
-"lang": "fr",
-"text": "Le vieil homme des toilettes, avec son histoire de Grunwalski « mort de froid », les laisse sans voix, et le montage s’attarde sur leurs visages perplexes."
-},
-"19daea8043d262d9": {
-"lang": "en",
-"text": "The old man in the toilets, with his story of Grunwalski “frozen to death”, leaves them speechless, and the editing lingers on their puzzled faces."
-},
-"d818c0f91726f466": {
-"lang": "fr",
-"text": "Il est donc clair que Paris est, pour ces garçons, un monde différent et déconcertant."
-},
-"241e825ded982dde": {
-"lang": "en",
-"text": "It is therefore clear that Paris is, for these boys, a different and baffling world."
-},
-"51fd23b9543b5cee": {
-"lang": "fr",
-"text": "En dernier lieu, l’accueil que Paris réserve aux héros ne saurait être sous-estimé."
-},
-"8aa18231f90674fa": {
-"lang": "en",
-"text": "Lastly, the welcome that Paris gives the heroes must not be underestimated."
-},
-"d6e4f24944c44aa6": {
-"lang": "fr",
-"text": "Qui plus est, les Parisiens se montrent plutôt indifférents ou accueillants."
-},
-"a8205cc1b2a667f1": {
-"lang": "en",
-"text": "What is more, the Parisians prove rather indifferent or welcoming."
-},
-"b96ce12ee8934d6b": {
-"lang": "fr",
-"text": "Par exemple, Saïd est stupéfait qu’un policier le traite avec courtoisie et l’appelle « monsieur »."
-},
-"b67e092840a5492c": {
-"lang": "en",
-"text": "For example, Saïd is amazed that a policeman treats him courteously and calls him “monsieur”."
-},
-"c70816bb6f7fc1fe": {
-"lang": "fr",
-"text": "À travers ces mots, Paris apparaît comme l’inverse de la cité, où le contact avec la police est toujours tendu."
-},
-"f0e33db408e1bac3": {
-"lang": "en",
-"text": "Through these words, Paris appears as the opposite of the estate, where contact with the police is always tense."
-},
-"08f58f10b4eb9d9b": {
-"lang": "fr",
-"text": "Penchons-nous sur le vernissage : un plan moyen nous place parmi les invités, qui regardent les trois amis sans a priori."
-},
-"c29b3254ebcf1175": {
-"lang": "en",
-"text": "Let us look at the private view: a medium shot places us among the guests, who look at the three friends without prejudice."
-},
-"de61035b6de4fbd1": {
-"lang": "fr",
-"text": "Cela dit, ce sont les héros qui rompent cette bienveillance, par la grossièreté de leur langage."
-},
-"62f926e052caa1ad": {
-"lang": "en",
-"text": "That said, it is the heroes who break this goodwill, through the coarseness of their language."
-},
-"9bb30624e8d5b3e5": {
-"lang": "fr",
-"text": "Ainsi, l’accueil de Paris, plus chaleureux que prévu, nuance l’image d’une capitale hostile."
-},
-"06f1f07ed89a43f1": {
-"lang": "en",
-"text": "Thus the welcome of Paris, warmer than expected, qualifies the image of a hostile capital."
-},
-"5ea6b4b727e5a95d": {
-"lang": "fr",
-"text": "Pour conclure, nous avons donc tâché de montrer que Paris est tout à la fois proche et lointaine, différente et déconcertante, et plus accueillante qu’on ne le croit."
-},
-"3ee0511c4521d646": {
-"lang": "en",
-"text": "To conclude, we have therefore tried to show that Paris is at once near and far, different and baffling, and more welcoming than one thinks."
-},
-"d65d35ed79755921": {
-"lang": "fr",
-"text": "La représentation de la capitale est donc nuancée, ni sombre ni idyllique."
-},
-"725e32507a753e5c": {
-"lang": "en",
-"text": "The representation of the capital is therefore nuanced, neither bleak nor idyllic."
-},
-"45a1dc5e16ba38b5": {
-"lang": "fr",
-"text": "Dans la mesure où Vinz menace, insulte et brandit un revolver, on pourrait s’attendre à ce que le spectateur n’éprouve aucune compassion pour lui."
-},
-"57da3c6dd0fad58c": {
-"lang": "en",
-"text": "Given that Vinz threatens, insults and brandishes a revolver, one might expect the viewer to feel no compassion for him."
-},
-"9a3e2361a1af08d2": {
-"lang": "fr",
-"text": "Certes, sa violence tient le spectateur à distance ; toutefois, sa fragilité, puis sa mort, suscitent une compassion qui l’emporte largement."
-},
-"6f557a2ad84ec9a4": {
-"lang": "en",
-"text": "Admittedly, his violence keeps the viewer at a distance; however, his fragility, then his death, arouse a compassion that largely wins out."
-},
-"b060343f042534c2": {
-"lang": "fr",
-"text": "Nous examinerons tour à tour cette violence, cette fragilité et ce sort final."
-},
-"b9e28484cd7cf0ae": {
-"lang": "en",
-"text": "We shall examine in turn this violence, this fragility and this final fate."
-},
-"bb24795635130987": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer la violence de Vinz, qui limite la compassion du spectateur."
-},
-"ab2d8c73e3320c0c": {
-"lang": "en",
-"text": "First of all, we should consider Vinz’s violence, which limits the viewer’s compassion."
-},
-"9715767453f69039": {
-"lang": "fr",
-"text": "En effet, il est prêt à braquer son revolver sur quelqu’un qui ne fait que plaisanter."
-},
-"0a703b29beeac1f8": {
-"lang": "en",
-"text": "Indeed, he is ready to point his revolver at someone who is only joking."
-},
-"c6cab675c7754aec": {
-"lang": "fr",
-"text": "Penchons-nous sur la scène où Vinz, chez Astérix, sort son arme pour obtenir l’argent que celui-ci doit à Saïd."
-},
-"5053b8c015db7cd8": {
-"lang": "en",
-"text": "Let us look closely at the scene in which Vinz, at Astérix’s flat, pulls out his weapon to get the money that Astérix owes Saïd."
-},
-"f06b522364f84d8a": {
-"lang": "fr",
-"text": "Ce que révèle cette scène, c’est une colère qui frappe au hasard : irrité par les images des infos, Vinz sort « le 44 » et menace un homme qui jouait avec Saïd."
-},
-"a03bc612f5bfed21": {
-"lang": "en",
-"text": "What this scene reveals is an anger that strikes at random: irritated by the news images, Vinz pulls out “the 44” and threatens a man who was only playing a game with Saïd."
-},
-"3e099379fa2427d2": {
-"lang": "fr",
-"text": "Ainsi, la violence de Vinz, dont le spectateur redoute les effets, limite sa compassion."
-},
-"154b7193108159a5": {
-"lang": "en",
-"text": "Thus Vinz’s violence, whose effects the viewer dreads, limits his compassion."
-},
-"9687d15c69e47569": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que cette violence cache une grande fragilité."
-},
-"aca84a2ee8063a0a": {
-"lang": "en",
-"text": "However, it is just as clear that this violence hides great fragility."
-},
-"e124451967d1ceae": {
-"lang": "fr",
-"text": "Qui plus est, Vinz joue un rôle qu’il n’a pas la force de tenir."
-},
-"294f7ded514fef67": {
-"lang": "en",
-"text": "What is more, Vinz plays a part that he does not have the strength to keep up."
-},
-"b56ad66dc5242fed": {
-"lang": "fr",
-"text": "Prenons l’exemple de la nuit parisienne, où Hubert somme Vinz de tirer sur un skinhead."
-},
-"b2c9a1145dc8cd06": {
-"lang": "en",
-"text": "Let us take the example of the Paris night, when Hubert orders Vinz to shoot a skinhead."
-},
-"c88fde01c107df30": {
-"lang": "fr",
-"text": "Or, lui qui prenait des « attitudes de gangster » devant son miroir pleure et finit par baisser le bras."
-},
-"ae2f3d2b6cb711c1": {
-"lang": "en",
-"text": "Yet he who struck “gangster attitudes” in front of his mirror cries and ends up lowering his arm."
-},
-"1989584f2ae4b8c8": {
-"lang": "fr",
-"text": "Ce détail est loin d’être anodin : le garçon qui s’entraînait à faire peur découvre qu’il ne peut pas tuer."
-},
-"7d9c72e9a47b98c8": {
-"lang": "en",
-"text": "This detail is far from insignificant: the boy who practised looking frightening discovers that he cannot kill."
-},
-"8d22182e4a7fcc64": {
-"lang": "fr",
-"text": "Cela n’enlève rien à sa violence ; ainsi, c’est la fragilité de Vinz qui éveille la compassion du spectateur."
-},
-"3b1c95c308457661": {
-"lang": "en",
-"text": "That takes nothing away from his violence; thus it is Vinz’s fragility that awakens the viewer’s compassion."
-},
-"f46e3f05ed092541": {
-"lang": "fr",
-"text": "En dernier lieu, la mort de Vinz, que rien ne rend héroïque, achève de gagner la compassion du spectateur."
-},
-"95a961f879f64c81": {
-"lang": "en",
-"text": "Lastly, Vinz’s death, which nothing makes heroic, finishes winning the viewer’s compassion."
-},
-"b7fadcdcb8490fec": {
-"lang": "fr",
-"text": "De fait, Vinz meurt peu après avoir remis son arme à Hubert."
-},
-"e69c41d2761b4216": {
-"lang": "en",
-"text": "Indeed, Vinz dies shortly after handing his weapon over to Hubert."
-},
-"bbbbbfa4391b06b9": {
-"lang": "fr",
-"text": "Songeons à la dernière scène, où un policier gifle Vinz, qui ne réplique pas."
-},
-"1ad2a18737981e49": {
-"lang": "en",
-"text": "Let us think of the final scene, in which a policeman slaps Vinz, who does not hit back."
-},
-"12b9716ca9c7fd55": {
-"lang": "fr",
-"text": "Vinz est menacé à la tempe par le policier qu’il avait moqué sur le toit ; le coup part, et l’écran se fond au noir."
-},
-"9f62fc0f809d1475": {
-"lang": "en",
-"text": "Vinz is threatened at the temple by the policeman whom he had mocked on the roof; the shot goes off, and the screen fades to black."
-},
-"0f4e82407ce783d5": {
-"lang": "fr",
-"text": "Cela est d’autant plus frappant que ce policier, « plus choqué que méchant », semble dépassé par son propre geste."
-},
-"6330624fa25290c1": {
-"lang": "en",
-"text": "This is all the more striking because this policeman, “more shocked than nasty”, seems overtaken by his own act."
-},
-"cfadf16ddc18c837": {
-"lang": "fr",
-"text": "Il est donc clair que, malgré tout, la violence de Vinz n’efface pas la compassion du spectateur : sa mort la renforce."
-},
-"6d885f09e5da00c8": {
-"lang": "en",
-"text": "It is therefore clear that, in spite of everything, Vinz’s violence does not wipe out the viewer’s compassion: his death strengthens it."
-},
-"3372aa41c2f92c55": {
-"lang": "fr",
-"text": "Pour conclure, la violence de Vinz freine la compassion du spectateur, tandis que sa fragilité l’éveille et que sa mort la renforce."
-},
-"a74ca0e7add7d1ea": {
-"lang": "en",
-"text": "To conclude, Vinz’s violence holds back the viewer’s compassion, whereas his fragility awakens it and his death strengthens it."
-},
-"9089c8d8736827d6": {
-"lang": "fr",
-"text": "Si ses menaces peuvent repousser, il n’en demeure pas moins que son sort final émeut profondément."
-},
-"8a5feadeb0d85add": {
-"lang": "en",
-"text": "While his threats may repel, the fact remains that his final fate moves us deeply."
-},
-"d74631fc518dbeac": {
-"lang": "fr",
-"text": "La compassion l’emporte donc."
-},
-"207719e7bb7c6a6e": {
-"lang": "en",
-"text": "Compassion therefore wins out."
-},
-"2820ec803e073230": {
-"lang": "fr",
-"text": "Il serait trop simpliste d’affirmer que le spectateur éprouve sans effort de la sympathie pour Vinz, Saïd et Hubert, qui volent, insultent et menacent."
-},
-"f8de1e70658d0699": {
-"lang": "en",
-"text": "It would be too simplistic to state that the viewer feels sympathy for Vinz, Saïd and Hubert without effort, who steal, insult and threaten."
-},
-"1e9104e69d4ac0bb": {
-"lang": "fr",
-"text": "Pourtant, la façon dont Kassovitz construit cette sympathie mérite réflexion : elle repose sur l’humour, sur la vie privée des personnages et sur l’injustice qu’ils subissent."
-},
-"18922c1c9893645f": {
-"lang": "en",
-"text": "Yet the way in which Kassovitz builds this sympathy deserves thought: it rests on humour, on the characters’ private lives and on the injustice they suffer."
-},
-"e0f63778d062968c": {
-"lang": "fr",
-"text": "Tout d’abord, le film rend les trois amis attachants par l’humour et la complicité qui les unissent."
-},
-"f2e41572520ed215": {
-"lang": "en",
-"text": "First of all, the film makes the three friends endearing through the humour and complicity that bind them."
-},
-"695bec64e67c2118": {
-"lang": "fr",
-"text": "De fait, leurs querelles finissent souvent par un fou rire."
-},
-"2383135c0f816521": {
-"lang": "en",
-"text": "Indeed, their quarrels often end in fits of laughter."
-},
-"8ff278e8fcc7503a": {
-"lang": "fr",
-"text": "Le meilleur exemple en est la scène où ils tentent de voler une voiture dans une rue de Paris."
-},
-"0c7af43fc318e6e3": {
-"lang": "en",
-"text": "The best example of this is the scene in which they try to steal a car in a Paris street."
-},
-"3f40c946fa91207d": {
-"lang": "fr",
-"text": "En choisissant de montrer trois voleurs incapables de conduire, Kassovitz transforme leur délit en comédie : ils « se marrent franchement » à chaque échec."
-},
-"f300554eb58607b0": {
-"lang": "en",
-"text": "By choosing to show three thieves who cannot drive, Kassovitz turns their offence into comedy: they “laugh openly” at every failure."
-},
-"3ffaaabddd9c01d8": {
-"lang": "fr",
-"text": "C’est en cela que le film inspire de la sympathie pour les trois personnages : on rit avec eux, non à leurs dépens."
-},
-"bdef7abee3660717": {
-"lang": "en",
-"text": "It is in this that the film inspires sympathy for the three characters: we laugh with them, not at their expense."
-},
-"f0f0df2b54b1d2f8": {
-"lang": "fr",
-"text": "En outre, il ne faut pas perdre de vue la vie familiale que le film accorde à chacun d’eux."
-},
-"ecb0ce7cc4f9549b": {
-"lang": "en",
-"text": "Besides, we must not lose sight of the family life that the film grants each of them."
-},
-"4fc0d45a2269de71": {
-"lang": "fr",
-"text": "En effet, chacun apparaît d’abord comme un frère ou un fils."
-},
-"eeba7e961b4b85fc": {
-"lang": "en",
-"text": "Indeed, each appears first as a brother or a son."
-},
-"e5c65fff6b3f2422": {
-"lang": "fr",
-"text": "Prenons l’exemple de la scène où Hubert rentre chez lui : elle illustre cette idée à la perfection."
-},
-"60c6c8331d723f37": {
-"lang": "en",
-"text": "Let us take the example of the scene in which Hubert goes home: it illustrates this idea perfectly."
-},
-"9514e954aea68fed": {
-"lang": "fr",
-"text": "Il embrasse sa mère enceinte, lit « avec difficulté » le manuel de sa sœur et glisse l’argent de l’électricité sous un pot de confitures."
-},
-"117873e72e02b563": {
-"lang": "en",
-"text": "He kisses his pregnant mother, reads his sister’s textbook “with difficulty” and slips the electricity money under a jam jar."
-},
-"8a9ab6ba66ecac71": {
-"lang": "fr",
-"text": "Le spectateur est amené à s’interroger sur l’origine de cet argent, tout en voyant que Hubert, loin de le garder, soutient les siens."
-},
-"eb13111f7558aab8": {
-"lang": "en",
-"text": "The viewer is led to wonder about the origin of this money, while seeing that Hubert, far from keeping it, supports his family."
-},
-"4a5963af054352d4": {
-"lang": "fr",
-"text": "On comprend dès lors pourquoi la sympathie du spectateur dépasse l’image du délinquant."
-},
-"85cce3a73785303a": {
-"lang": "en",
-"text": "One can therefore understand why the viewer’s sympathy goes beyond the image of the delinquent."
-},
-"7b997548e44c6630": {
-"lang": "fr",
-"text": "En dernier lieu, l’injustice dont ils sont victimes ne saurait être sous-estimée."
-},
-"e3367657a13227ac": {
-"lang": "en",
-"text": "Lastly, the injustice of which they are victims cannot be underestimated."
-},
-"b8c7298aee3f871b": {
-"lang": "fr",
-"text": "De fait, le film place le spectateur du côté de ceux qui reçoivent les coups."
-},
-"3650a7c21c2f868c": {
-"lang": "en",
-"text": "Indeed, the film places the viewer on the side of those who take the blows."
-},
-"c27234a0e2ff46d5": {
-"lang": "fr",
-"text": "Le meilleur exemple que l’on puisse en donner est celui de la salle d’interrogatoire, où Hubert et Saïd, menottés, sont frappés par des policiers ivres."
-},
-"9e023f82000ab96a": {
-"lang": "en",
-"text": "The best example one can give of this is that of the interrogation room, where Hubert and Saïd, handcuffed, are hit by drunken policemen."
-},
-"51389df69e9c9d91": {
-"lang": "fr",
-"text": "Saïd, « au bord des larmes », ne lâche pas le policier du regard."
-},
-"7bd663909a5b8c4a": {
-"lang": "en",
-"text": "Saïd, “on the verge of tears”, does not take his eyes off the policeman."
-},
-"17c8189a44565452": {
-"lang": "fr",
-"text": "Un tel jugement mérite néanmoins d’être nuancé : Vinz a beau être victime, il fait reculer de peur des invités de la galerie d’art."
-},
-"f7b5e6fc9e47b651": {
-"lang": "en",
-"text": "Such a judgement nevertheless needs to be qualified: Vinz may well be a victim, but he makes guests at the art gallery draw back in fear."
-},
-"0dc5b77a1cddb78f": {
-"lang": "fr",
-"text": "Ainsi, le film inspire de la sympathie pour les trois personnages principaux sans pour autant les excuser."
-},
-"b5e5feb2d3d5e997": {
-"lang": "en",
-"text": "Thus the film inspires sympathy for the three main characters without for all that excusing them."
-},
-"92eb36c6c7f40228": {
-"lang": "fr",
-"text": "Pour conclure, le film gagne la sympathie du spectateur pour Vinz, Saïd et Hubert par le rire de leur amitié, par leur vie de famille et par les coups qu’ils reçoivent."
-},
-"51cf99b8d2775533": {
-"lang": "en",
-"text": "To conclude, the film wins the viewer’s sympathy for Vinz, Saïd and Hubert through the laughter of their friendship, their family life and the blows they receive."
-},
-"0aac80f5a8c0fde7": {
-"lang": "fr",
-"text": "Cette sympathie reste pourtant lucide, puisqu’elle ne cache ni leur violence ni leurs fautes."
-},
-"e9a1cc99ff79d37f": {
-"lang": "en",
-"text": "This sympathy nevertheless remains clear-sighted, since it hides neither their violence nor their faults."
-},
-"5ae9e2fef48ab967": {
-"lang": "fr",
-"text": "Il convient de se demander dans quelle mesure Vinz, Saïd et Hubert sont des stéréotypes : le caïd bravache, le farceur bavard et le sage qui veut partir."
-},
-"c2146b09ec2f086d": {
-"lang": "en",
-"text": "We should ask to what extent Vinz, Saïd and Hubert are stereotypes: the swaggering tough guy, the talkative joker and the wise one who wants to leave."
-},
-"d8bfe325cc083d07": {
-"lang": "fr",
-"text": "Certes, ces traits sont bien présents ; toutefois, ils sont joués, dépassés, puis dénoncés par le film lui-même."
-},
-"3f978cf550aa3578": {
-"lang": "en",
-"text": "Admittedly, these traits are indeed present; however, they are acted out, transcended and then denounced by the film itself."
-},
-"329a039bde6ebb37": {
-"lang": "fr",
-"text": "Les trois amis sont donc plus réalistes que stéréotypés."
-},
-"b7e240ce541c2e6b": {
-"lang": "en",
-"text": "The three friends are therefore more realistic than stereotyped."
-},
-"9d476498b7d823cc": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer que chacun des trois amis semble correspondre à un type."
-},
-"85b62ff4a9f23dde": {
-"lang": "en",
-"text": "First of all, we should consider that each of the three friends seems to match a type."
-},
-"bf64a6cf5153f64f": {
-"lang": "fr",
-"text": "Qui plus est, Vinz soigne son image de gangster."
-},
-"4f44245942924ec7": {
-"lang": "en",
-"text": "What is more, Vinz cultivates his gangster image."
-},
-"3a9db3508da1342c": {
-"lang": "fr",
-"text": "C’est précisément cette idée que l’on observe lorsque, dans sa chambre, Vinz se présente comme l’un des derniers « guérilleros de la jungle urbaine »."
-},
-"c548ab7495b8682b": {
-"lang": "en",
-"text": "It is precisely this idea that we see when, in his bedroom, Vinz presents himself as one of the last “guerrillas of the urban jungle”."
-},
-"8caa92745fc34724": {
-"lang": "fr",
-"text": "Ce que de telles paroles trahissent, c’est une pose : Saïd, d’ailleurs, lui répond aussitôt par une moquerie."
-},
-"d5fcb38097fabfed": {
-"lang": "en",
-"text": "What such words betray is a pose: Saïd, moreover, answers him at once with a jibe."
-},
-"ba20e59cdcfb8ac6": {
-"lang": "fr",
-"text": "Cette pose se répète devant le miroir, où Vinz prend des « attitudes de gangster »."
-},
-"8af0e007b1c08665": {
-"lang": "en",
-"text": "This pose is repeated in front of the mirror, where Vinz strikes “gangster attitudes”."
-},
-"eba827823dcead95": {
-"lang": "fr",
-"text": "Cela dit, ce stéréotype est un rôle que Vinz joue lui-même : il n’est donc pas imposé par le film."
-},
-"48ac0dc7afa3202e": {
-"lang": "en",
-"text": "That said, this stereotype is a part that Vinz plays himself: it is therefore not imposed by the film."
-},
-"a952db0161a5a81a": {
-"lang": "fr",
-"text": "De plus, il est essentiel de garder à l’esprit que les trois amis dépassent leur type dès que la violence devient réelle."
-},
-"1f51a4deb8c1f588": {
-"lang": "en",
-"text": "Moreover, it is essential to bear in mind that the three friends go beyond their type as soon as violence becomes real."
-},
-"52494d460c296259": {
-"lang": "fr",
-"text": "En effet, la nuit parisienne les montre incapables de tenir leur rôle."
-},
-"bdc61fd0f1e21180": {
-"lang": "en",
-"text": "Indeed, the Paris night shows them unable to keep up their parts."
-},
-"6f16a8fc9caf99a2": {
-"lang": "fr",
-"text": "On le voit clairement lorsque Hubert somme Vinz de tirer sur le skinhead que celui-ci vient de traîner dans une cour."
-},
-"b915ae450d9f6826": {
-"lang": "en",
-"text": "We see this clearly when Hubert orders Vinz to shoot the skinhead whom Vinz has just dragged into a courtyard."
-},
-"3884ca615edb0dff": {
-"lang": "fr",
-"text": "À travers ces mots, « jouer à la racaille », Hubert dénonce un rôle ; or Vinz pleure et baisse le bras, tandis que Saïd ne bouge plus."
-},
-"a4fec1ffe2c94db6": {
-"lang": "en",
-"text": "Through these words, “play at being a thug”, Hubert denounces a role; yet Vinz cries and lowers his arm, while Saïd stands frozen."
-},
-"ba029ab9b6af7f9b": {
-"lang": "fr",
-"text": "Si Vinz n’avait été qu’un caïd de cinéma, il aurait tiré sans hésiter."
-},
-"942e4989bd273098": {
-"lang": "en",
-"text": "If Vinz had been only a movie tough guy, he would have fired without hesitation."
-},
-"f0d907298e7c29d4": {
-"lang": "fr",
-"text": "Ainsi, Vinz est non seulement un stéréotype joué, mais aussi un personnage réaliste qui doute."
-},
-"8f16492bc1987db9": {
-"lang": "en",
-"text": "Thus Vinz is not only an acted-out stereotype but also a realistic character who doubts."
-},
-"20d987f20510f2e0": {
-"lang": "fr",
-"text": "En dernier lieu, le regard des autres, qui enferme les trois amis dans des clichés, ne saurait être sous-estimé."
-},
-"1da44034b9723e9d": {
-"lang": "en",
-"text": "Lastly, the gaze of others, which shuts the three friends into clichés, cannot be underestimated."
-},
-"d98d026db8f7cd08": {
-"lang": "fr",
-"text": "En effet, ceux qui les croisent ne voient en eux que des fauteurs de troubles."
-},
-"c29001ee5d4d31a1": {
-"lang": "en",
-"text": "Indeed, those who meet them see in them only troublemakers."
-},
-"40828540cae90510": {
-"lang": "fr",
-"text": "C’est notamment le cas lorsque la journaliste, restée dans sa voiture, les interroge : Hubert lui rappelle que la cité n’est pas « Thoiry »."
-},
-"71adfba13578bc51": {
-"lang": "en",
-"text": "This is notably the case when the journalist, who has stayed in her car, questions them: Hubert reminds her that the estate is not “Thoiry”."
-},
-"b9991080d0e83809": {
-"lang": "fr",
-"text": "Si l’on compare avec le mur de télévisions du Forum des Halles, où un montage trafiqué montre Vinz insultant des CRS, le cliché devient fabrication."
-},
-"412c84a8ff202cf6": {
-"lang": "en",
-"text": "If we compare with the wall of televisions at the Forum des Halles, where a doctored edit shows Vinz insulting riot police, the cliché becomes fabrication."
-},
-"07b4378d24447ced": {
-"lang": "fr",
-"text": "Il n’en reste pas moins que le stéréotype vient moins des trois amis que du regard des autres : ils sont donc plus réalistes."
-},
-"d03e22ff01a77a3d": {
-"lang": "en",
-"text": "The fact remains that the stereotype comes less from the three friends than from the gaze of others: they are therefore more realistic."
-},
-"a1e65c238c694363": {
-"lang": "fr",
-"text": "Pour conclure, il apparaît donc que les trois personnages principaux ont des traits de stéréotypes, qu’ils jouent eux-mêmes."
-},
-"dd72bbdf918a5ae0": {
-"lang": "en",
-"text": "To conclude, it therefore appears that the three main characters have stereotyped traits, which they act out themselves."
-},
-"b70ecbf5676de515": {
-"lang": "fr",
-"text": "Mais leurs doutes et le regard qu’on porte sur eux en font des personnages plus réalistes que stéréotypés."
-},
-"a798900824426ec5": {
-"lang": "en",
-"text": "But their doubts and the way others look at them make them characters who are more realistic than stereotyped."
-},
-"7ceaad4aa0eb8c4c": {
-"lang": "fr",
-"text": "Le film respecte ainsi leur complexité."
-},
-"b7c69bc7c8591c56": {
-"lang": "en",
-"text": "The film thus respects their complexity."
-},
-"24a8ae9aebf02e95": {
-"lang": "fr",
-"text": "Il serait trop simpliste d’affirmer qu’Abdel Ichaha, que l’on aperçoit à peine, n’a qu’un rôle secondaire dans le film."
-},
-"56980e162a9b5d89": {
-"lang": "en",
-"text": "It would be too simplistic to state that Abdel Ichaha, whom we barely glimpse, has only a minor role in the film."
-},
-"1fb42d2741981cb2": {
-"lang": "fr",
-"text": "La façon dont Kassovitz le tient presque hors de l’écran mérite réflexion : Abdel déclenche l’action, hante les personnages et annonce la fin."
-},
-"e89cab01d216bc60": {
-"lang": "en",
-"text": "The way in which Kassovitz keeps him almost off the screen deserves thought: Abdel sets off the action, haunts the characters and foreshadows the ending."
-},
-"1c0421ef88b6ca4d": {
-"lang": "fr",
-"text": "Pourtant, son importance tient moins à sa présence qu’à son absence même."
-},
-"e293e5ed8a0f814e": {
-"lang": "en",
-"text": "Yet his importance lies less in his presence than in his very absence."
-},
-"65ffe5ea0936899a": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer qu’Abdel est d’emblée à l’origine de l’intrigue."
-},
-"4581d61b3575a0e4": {
-"lang": "en",
-"text": "First of all, we should consider that Abdel is, from the outset, the origin of the plot."
-},
-"68cc9cf14f0cdfe8": {
-"lang": "fr",
-"text": "De fait, les émeutes comme la menace de Vinz découlent de la bavure dont il est victime."
-},
-"7c7834d8158426f8": {
-"lang": "en",
-"text": "Indeed, the riots as well as Vinz’s threat stem from the police blunder of which he is the victim."
-},
-"08c683a3db52ab57": {
-"lang": "fr",
-"text": "Il suffit de considérer le reportage du générique pour s’en rendre compte : une présentatrice annonce qu’un jeune a été « sévèrement blessé »."
-},
-"36994adba0604d05": {
-"lang": "en",
-"text": "You need only consider the news report in the opening credits to see this: a presenter announces that a young man has been “severely injured”."
-},
-"afe08d6dba5eb246": {
-"lang": "fr",
-"text": "À force de n’être qu’un nom prononcé à la télévision, Abdel devient une cause avant d’être un visage."
-},
-"f73cdec676215a91": {
-"lang": "en",
-"text": "By dint of being only a name spoken on television, Abdel becomes a cause before being a face."
-},
-"23ee244962bb40f9": {
-"lang": "fr",
-"text": "Ce détail est loin d’être anodin : le film nomme Abdel avant d’avoir montré Vinz, Saïd ou Hubert."
-},
-"eb8066721283d914": {
-"lang": "en",
-"text": "This detail is far from insignificant: the film names Abdel before having shown Vinz, Saïd or Hubert."
-},
-"d6f3caaae5ac1c30": {
-"lang": "fr",
-"text": "Ainsi, l’importance d’Abdel tient d’abord à son rôle de point de départ du film."
-},
-"8d4247d4a1e7a30b": {
-"lang": "en",
-"text": "Thus Abdel’s importance lies first in his role as the film’s starting point."
-},
-"109d5eab355da0d6": {
-"lang": "fr",
-"text": "D’une part, Abdel est presque invisible ; d’autre part, cette absence même lui donne du poids."
-},
-"d862c9a6624f4328": {
-"lang": "en",
-"text": "On the one hand, Abdel is almost invisible; on the other, this very absence gives him weight."
-},
-"16390653a323a949": {
-"lang": "fr",
-"text": "En effet, quand le trio vient le voir, il n’aperçoit qu’un corps."
-},
-"a15e2e22a1d36a8a": {
-"lang": "en",
-"text": "Indeed, when the trio comes to see him, they glimpse only a body."
-},
-"13e548caddf40281": {
-"lang": "fr",
-"text": "Penchons-nous sur la scène de l’hôpital : par une bande de verre transparent, les garçons regardent Abdel, « bardé de tuyaux »."
-},
-"2d8bdaa2d1620fba": {
-"lang": "en",
-"text": "Let us look closely at the hospital scene: through a strip of clear glass, the boys look at Abdel, “covered in tubes”."
-},
-"beef2aa8e7e16862": {
-"lang": "fr",
-"text": "Ce que révèle cette scène, c’est une présence réduite à un corps : ils ne voient « pas vraiment Abdel »."
-},
-"15ea11b01e02f6a6": {
-"lang": "en",
-"text": "What this scene reveals is a presence reduced to a body: they do not “really see Abdel”."
-},
-"1078094bcf24044a": {
-"lang": "fr",
-"text": "Cela est d’autant plus frappant que le mur est en verre opaque : son père n’y voit que des ombres, qui s’éclipsent par respect."
-},
-"1ef2a4fc6f6f0b3a": {
-"lang": "en",
-"text": "This is all the more striking because the wall is of opaque glass: his father sees only shadows there, which slip away out of respect."
-},
-"c5966c35391c8c63": {
-"lang": "fr",
-"text": "Ainsi, Abdel est bel et bien là, et son importance tient à ce qu’il reste inaccessible."
-},
-"6abd87b69e4ce3f1": {
-"lang": "en",
-"text": "Thus Abdel is well and truly there, and his importance lies in the fact that he remains out of reach."
-},
-"babb06ac548bfe23": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que la mort d’Abdel donne au film sa dimension tragique."
-},
-"4c35665c28c4b41a": {
-"lang": "en",
-"text": "However, it is just as clear that Abdel’s death gives the film its tragic dimension."
-},
-"9bd25165ba4beaed": {
-"lang": "fr",
-"text": "Qui plus est, elle est annoncée sur un écran, au milieu d’autres images."
-},
-"1b1d804966372dd3": {
-"lang": "en",
-"text": "What is more, it is announced on a screen, amid other images."
-},
-"faad582a9c0f2e65": {
-"lang": "fr",
-"text": "Il suffit de penser à la scène du Forum des Halles : la photo d’Abdel s’inscrit sur un mur de télévisions, et il est mort."
-},
-"d6a623ddffd116d6": {
-"lang": "en",
-"text": "You need only think of the scene at the Forum des Halles: Abdel’s photo appears on a wall of televisions, and he is dead."
-},
-"db807a8e8711cac6": {
-"lang": "fr",
-"text": "Cela est d’autant plus frappant que la nouvelle est suivie du record de la plus grande pizza du monde : le montage banalise la mort."
-},
-"bc3cb07a8a1688a2": {
-"lang": "en",
-"text": "This is all the more striking because the news is followed by the world record for the largest pizza: the editing trivialises the death."
-},
-"343217eba7646803": {
-"lang": "fr",
-"text": "Pourtant, le trio reste silencieux, et Vinz, qui avait promis de « rétablir la balance », disparaît."
-},
-"407ca177242abdf3": {
-"lang": "en",
-"text": "Yet the trio stays silent, and Vinz, who had promised to “restore the balance”, vanishes."
-},
-"395fa1bd5f04cb84": {
-"lang": "fr",
-"text": "Cela n’enlève rien à l’importance d’Abdel : ainsi, sa mort lance la dernière séquence."
-},
-"3a682aae8688a519": {
-"lang": "en",
-"text": "That takes nothing away from Abdel’s importance: thus his death launches the final sequence."
-},
-"1e942d25da15ed3c": {
-"lang": "fr",
-"text": "Pour conclure, nous avons donc tâché de montrer qu’Abdel Ichaha, bien que l’on ne fasse que l’apercevoir, est essentiel au film : il en est la cause, l’image et le signal."
-},
-"5eba160c6b39bb66": {
-"lang": "en",
-"text": "To conclude, we have therefore tried to show that Abdel Ichaha, although we only glimpse him, is essential to the film: he is its cause, its image and its signal."
-},
-"1cc1ae04f4496994": {
-"lang": "fr",
-"text": "Son importance tient à son absence même."
-},
-"062b351db92c74d7": {
-"lang": "en",
-"text": "His importance lies in his very absence."
-},
-"365c707298b26811": {
-"lang": "fr",
-"text": "Il convient de se demander dans quelle mesure le titre « La Haine » est bien choisi, puisque la haine traverse tout le film."
-},
-"79257170fcefebc7": {
-"lang": "en",
-"text": "We should ask to what extent the title “La Haine” is well chosen, since hatred runs through the whole film."
-},
-"8cae0ac1c33ebb89": {
-"lang": "fr",
-"text": "Certes, la haine est partout ; toutefois, le film montre aussi l’amitié, le rire et une chute annoncée."
-},
-"20d0cc30559cbd3c": {
-"lang": "en",
-"text": "Admittedly, hatred is everywhere; however, the film also shows friendship, laughter and a fall that is announced."
-},
-"2f8d21cfb1107a81": {
-"lang": "fr",
-"text": "Nous verrons que ce titre est juste, mais incomplet."
-},
-"3359908e9ac6df35": {
-"lang": "en",
-"text": "We shall see that this title is right, but incomplete."
-},
-"1d1597bf5480cf06": {
-"lang": "fr",
-"text": "Tout d’abord, le titre est bien choisi, car la haine règne dès les premières images."
-},
-"d24937c1b84696eb": {
-"lang": "en",
-"text": "First of all, the title is well chosen, because hatred reigns from the very first images."
-},
-"eec5c5ecdac1390e": {
-"lang": "fr",
-"text": "De fait, le titre s’affiche sur une confrontation sans un mot."
-},
-"f9f4e9b7a4e9bca5": {
-"lang": "en",
-"text": "Indeed, the title appears over a confrontation without a word."
-},
-"d9adeb0754ffa262": {
-"lang": "fr",
-"text": "Penchons-nous sur la scène où le titre apparaît : un jeune se tient « immobile » devant une ligne de CRS."
-},
-"791ecf888de2b63b": {
-"lang": "en",
-"text": "Let us look closely at the scene in which the title appears: a young man stands “motionless” in front of a line of riot police."
-},
-"b86746dded3ba248": {
-"lang": "fr",
-"text": "En choisissant de placer le titre sur cette image, Kassovitz associe d’emblée la haine à un face-à-face silencieux."
-},
-"1f99de97445c2b67": {
-"lang": "en",
-"text": "By choosing to place the title over this image, Kassovitz at once associates hatred with a silent face-off."
-},
-"cb052c8b330e28fe": {
-"lang": "fr",
-"text": "Ce qui frappe, c’est que ce jeune est Saïd, qui écrit aussitôt sur un car de CRS un slogan contre la police."
-},
-"93928aaa480f35bb": {
-"lang": "en",
-"text": "What is striking is that this young man is Saïd, who immediately writes a slogan against the police on a riot-police van."
-},
-"b13a3e26a7d6253f": {
-"lang": "fr",
-"text": "On comprend dès lors pourquoi le titre est bien choisi : la haine est là avant même que les trois amis se parlent."
-},
-"405993385839006a": {
-"lang": "en",
-"text": "One can therefore understand why the title is well chosen: hatred is there before the three friends even speak to one another."
-},
-"98f190c69d6728c7": {
-"lang": "fr",
-"text": "De plus, il est essentiel de garder à l’esprit que le film montre la haine comme un cercle vicieux."
-},
-"cc6d61b37a283fa3": {
-"lang": "en",
-"text": "Moreover, it is essential to bear in mind that the film shows hatred as a vicious circle."
-},
-"14a2367d3c6834b8": {
-"lang": "fr",
-"text": "En effet, chaque camp répond à la haine par la haine."
-},
-"8ad98be8d2caeb94": {
-"lang": "en",
-"text": "Indeed, each side answers hatred with hatred."
-},
-"5ab87f0a6e36cc95": {
-"lang": "fr",
-"text": "Songeons à la discussion des toilettes, où Hubert affirme que « la haine attire la haine »."
-},
-"838d2643a718f22a": {
-"lang": "en",
-"text": "Let us think of the discussion in the toilets, where Hubert states that “hatred breeds hatred”."
-},
-"53853ac06876f856": {
-"lang": "fr",
-"text": "En choisissant de confier cette phrase à Hubert, le plus réfléchi des trois, Kassovitz donne au titre son explication."
-},
-"72525d7726282c70": {
-"lang": "en",
-"text": "By choosing to give this sentence to Hubert, the most thoughtful of the three, Kassovitz gives the title its explanation."
-},
-"15224bb592e17cbf": {
-"lang": "fr",
-"text": "Le spectateur est amené à s’interroger sur cette phrase quand, à l’aube, le policier que Vinz avait moqué sur le toit le gifle."
-},
-"303361c670cc9bf6": {
-"lang": "en",
-"text": "The viewer is led to wonder about this sentence when, at dawn, the policeman whom Vinz had mocked on the roof slaps him."
-},
-"448ffcd35c23d4f5": {
-"lang": "fr",
-"text": "C’est en cela que le titre est bien choisi : il désigne un engrenage plus qu’un sentiment."
-},
-"972db23d1bc34885": {
-"lang": "en",
-"text": "It is in this that the title is well chosen: it names a mechanism more than a feeling."
-},
-"20b6dd23c7e18c78": {
-"lang": "fr",
-"text": "En dernier lieu, la chute annoncée par la voix d’Hubert ne saurait être sous-estimée."
-},
-"fe94e57230f59df8": {
-"lang": "en",
-"text": "Lastly, the fall announced by Hubert’s voice cannot be underestimated."
-},
-"1e66f833853dac2b": {
-"lang": "fr",
-"text": "De fait, l’histoire de l’homme qui tombe ouvre le film et revient sur les toits."
-},
-"00e32c96b603d929": {
-"lang": "en",
-"text": "Indeed, the story of the man who falls opens the film and returns on the rooftops."
-},
-"5729f5dd74ad04be": {
-"lang": "fr",
-"text": "Prenons l’exemple de la scène sur les toits de Paris, où Hubert dit que le problème « c’est l’atterrissage »."
-},
-"a00c4a37e68a0a32": {
-"lang": "en",
-"text": "Let us take the example of the scene on the rooftops of Paris, where Hubert says that the problem “is the landing”."
-},
-"42aa5c2ab6bba314": {
-"lang": "fr",
-"text": "Peut-être cette histoire résume-t-elle mieux le film que son titre, car il y a quelque chose de fataliste dans cette chute."
-},
-"280003f78342dd7a": {
-"lang": "en",
-"text": "Perhaps this story sums up the film better than its title, because there is something fatalistic in this fall."
-},
-"99adbe70aabde16b": {
-"lang": "fr",
-"text": "Un tel jugement mérite néanmoins d’être nuancé : bien que la haine cause cette chute, elle ne dit rien de leur amitié."
-},
-"30b832f4b251164e": {
-"lang": "en",
-"text": "Such a judgement nevertheless needs to be qualified: although hatred causes this fall, it says nothing of their friendship."
-},
-"fc8b94e21c42a7b2": {
-"lang": "fr",
-"text": "Il est donc clair que le titre est bien choisi, sans pour autant refléter exactement le thème principal."
-},
-"e9201c75112e818a": {
-"lang": "en",
-"text": "It is therefore clear that the title is well chosen, without for all that reflecting the main theme exactly."
-},
-"21dc8451da28615d": {
-"lang": "fr",
-"text": "Pour conclure, si le titre est bien choisi, il n’en demeure pas moins qu’il ne reflète pas exactement le thème principal du film."
-},
-"ea5de6535006a690": {
-"lang": "en",
-"text": "To conclude, while the title is well chosen, the fact remains that it does not reflect the film’s main theme exactly."
-},
-"25b86576971873ed": {
-"lang": "fr",
-"text": "La haine domine l’écran, mais la chute qu’annonce Hubert résume mieux leur destin."
-},
-"454390ce72c7bc6e": {
-"lang": "en",
-"text": "Hatred dominates the screen, but the fall that Hubert announces sums up their fate better."
-},
-"d5e94cee16e924ee": {
-"lang": "fr",
-"text": "Cette opinion est donc juste, mais incomplète."
-},
-"9d8b3610c03bbe99": {
-"lang": "en",
-"text": "This opinion is therefore right, but incomplete."
-},
-"1ca31a929da1dd74": {
-"lang": "fr",
-"text": "Il serait trop simpliste d’affirmer que La Haine traite l’exclusion sociale en se bornant à plaindre trois jeunes rejetés."
-},
-"059afe6e18c1243b": {
-"lang": "en",
-"text": "It would be too simplistic to claim that La Haine treats social exclusion by merely pitying three rejected young men."
-},
-"89a252d901f83ce9": {
-"lang": "fr",
-"text": "Kassovitz la montre dans le regard des médias, dans la violence policière et dans la nuit parisienne, où les garçons restent à la porte, en partie par leur faute."
-},
-"2e2edd247fa3d842": {
-"lang": "en",
-"text": "Kassovitz shows it in the gaze of the media, in police violence and in the Parisian night, where the boys are left at the door, partly through their own fault."
-},
-"195342344b6d86f8": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer le regard que les médias portent sur la cité."
-},
-"4d5d215e826ba828": {
-"lang": "en",
-"text": "First of all, we should consider the gaze that the media cast on the housing estate."
-},
-"38859eec5d539626": {
-"lang": "fr",
-"text": "En effet, les journalistes interrogent les jeunes depuis leur voiture, sans en descendre."
-},
-"954b093add4e653e": {
-"lang": "en",
-"text": "Indeed, the journalists question the young men from their car, without getting out of it."
-},
-"601c232b5af31fe7": {
-"lang": "fr",
-"text": "Le meilleur exemple en est la journaliste à qui Hubert lance qu’on n’est pas « à Thoiry »."
-},
-"205c149263ffeff8": {
-"lang": "en",
-"text": "The best example of this is the journalist to whom Hubert retorts that this is not “Thoiry”."
-},
-"00e516f795998ae3": {
-"lang": "fr",
-"text": "À travers ces mots, Hubert assimile la cité à un zoo que l’on traverse en voiture."
-},
-"61d2a708e0235925": {
-"lang": "en",
-"text": "Through these words, Hubert likens the estate to a zoo that one drives through."
-},
-"4998048e06d6d19b": {
-"lang": "fr",
-"text": "Aux Halles, Vinz découvre un reportage dont le montage, truqué, lui fait insulter des CRS qui reçoivent des pierres."
-},
-"5fdee80d204b6dce": {
-"lang": "en",
-"text": "At Les Halles, Vinz discovers a report whose rigged editing has him insulting riot police who are being pelted with stones."
-},
-"f9cda009c106fbd5": {
-"lang": "fr",
-"text": "Ainsi, l’exclusion sociale commence par des images qui rangent la cité dans une catégorie à part."
-},
-"937ee74d5f0d1716": {
-"lang": "en",
-"text": "Thus social exclusion begins with images that put the estate into a category apart."
-},
-"048ff10045e27ffd": {
-"lang": "fr",
-"text": "De plus, il est essentiel de garder à l’esprit que la police traite les garçons en ennemis plutôt qu’en citoyens."
-},
-"e7e1a942d90ebfc2": {
-"lang": "en",
-"text": "Moreover, it is essential to bear in mind that the police treat the boys as enemies rather than as citizens."
-},
-"6caf552ff12fa570": {
-"lang": "fr",
-"text": "Qui plus est, cette hostilité les suit hors de la cité."
-},
-"06190bb38e4d3eee": {
-"lang": "en",
-"text": "What is more, this hostility follows them beyond the estate."
-},
-"0ca9eae4f5da3639": {
-"lang": "fr",
-"text": "Songeons à l’interrogatoire parisien, qui illustre cette idée à la perfection : Hubert et Saïd, menottés, y sont frappés par des policiers ivres."
-},
-"2a379671ac7ea473": {
-"lang": "en",
-"text": "Let us think of the Parisian interrogation, which illustrates this idea perfectly: Hubert and Saïd, handcuffed, are struck there by drunken policemen."
-},
-"3dd13830a57035e3": {
-"lang": "fr",
-"text": "Un des policiers affirme qu’on peut les abattre « comme des chiens d’Arabes »."
-},
-"22d56268ca37c8fa": {
-"lang": "en",
-"text": "One of the policemen says that they can be shot “like Arab dogs”."
-},
-"91a147984144aca9": {
-"lang": "fr",
-"text": "Ce que de telles paroles trahissent, c’est un mépris qui retire aux garçons jusqu’à leur statut de citoyens."
-},
-"e11f32488eff042f": {
-"lang": "en",
-"text": "What such words betray is a contempt that strips the boys even of their status as citizens."
-},
-"3489793085102f23": {
-"lang": "fr",
-"text": "Il est donc clair que, bien que censée les protéger, la police voit d’abord en eux des suspects."
-},
-"a53d0ef3813cfe5a": {
-"lang": "en",
-"text": "It is therefore clear that, although it is supposed to protect them, the police see in them first of all suspects."
-},
-"939f1687341bdba3": {
-"lang": "fr",
-"text": "En dernier lieu, la part que prennent les jeunes eux-mêmes à leur mise à l’écart ne saurait être sous-estimée."
-},
-"050685c01cd4bd49": {
-"lang": "en",
-"text": "Lastly, the share that the young men themselves take in their own marginalisation cannot be underestimated."
-},
-"15355b67fdf33223": {
-"lang": "fr",
-"text": "En effet, les invités de la galerie les accueillent « sans a priori », mais les garçons se comportent « comme des voleurs »."
-},
-"e638ff0e8ad3da1c": {
-"lang": "en",
-"text": "Indeed, the guests at the gallery welcome them “without prejudice”, but the boys behave “like thieves”."
-},
-"5b2a9a253c43229d": {
-"lang": "fr",
-"text": "Le meilleur exemple que l’on puisse en donner est celui de la fête qui s’interrompt : un invité les prie de partir."
-},
-"5ed41205d30d9d2d": {
-"lang": "en",
-"text": "The best example one can give of this is that of the party that stops: a guest asks them to leave."
-},
-"4b090b57b8d4480a": {
-"lang": "fr",
-"text": "Si l’on compare avec les policiers, l’accueil surprend ; or ces invités reculent devant Vinz."
-},
-"f7d23a88bf707057": {
-"lang": "en",
-"text": "If we compare with the policemen, the welcome is surprising; yet these guests then recoil from Vinz."
-},
-"092fe7e8a0378ed3": {
-"lang": "fr",
-"text": "Il n’en reste pas moins que, dehors, les taxis les rejettent : « On est enfermés dehors ! »"
-},
-"d015e61f23713457": {
-"lang": "en",
-"text": "The fact remains that, outside, the taxis turn them away: “We’re locked out!”"
-},
-"00ed8b4061a2fd73": {
-"lang": "fr",
-"text": "Il est donc clair que l’exclusion est aussi entretenue par ceux qui la subissent."
-},
-"9906e7cabdc7451d": {
-"lang": "en",
-"text": "It is therefore clear that exclusion is also kept going by those who suffer it."
-},
-"515291e37fbec5fd": {
-"lang": "fr",
-"text": "Pour conclure, Kassovitz traite l’exclusion sociale sous trois angles : le regard des médias, l’hostilité de la police et la part que prennent les jeunes à leur propre mise à l’écart."
-},
-"d14fb23ecd417fd2": {
-"lang": "en",
-"text": "To conclude, Kassovitz treats social exclusion from three angles: the gaze of the media, the hostility of the police and the part the young men take in their own marginalisation."
-},
-"3438a82bcc3092e0": {
-"lang": "fr",
-"text": "Le film refuse ainsi de réduire l’exclusion à une simple injustice subie."
-},
-"98f871141465218d": {
-"lang": "en",
-"text": "The film thus refuses to reduce exclusion to a mere injustice suffered."
-},
-"a099cef41ed324d8": {
-"lang": "fr",
-"text": "Dans la mesure où la cité est violente, on pourrait s’attendre à ce que Kassovitz lui oppose une famille protectrice."
-},
-"f4b80fc2b85e81a2": {
-"lang": "en",
-"text": "Given that the estate is violent, one might expect Kassovitz to set a protective family against it."
-},
-"e157601da5bdaf1c": {
-"lang": "fr",
-"text": "Certes, la famille offre chaleur et humour chez Vinz ; toutefois, elle est fragilisée par la pauvreté chez Hubert et, chez Saïd, son autorité n’empêche pas la dérive."
-},
-"3fbea35d20f70b83": {
-"lang": "en",
-"text": "Admittedly, the family offers warmth and humour in Vinz’s home; however, it is weakened by poverty in Hubert’s and, in Saïd’s, its authority does not prevent him from drifting."
-},
-"1a95232cee6ccd61": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer la chaleur bruyante de la famille de Vinz."
-},
-"4008a784bf022416": {
-"lang": "en",
-"text": "First of all, we should consider the noisy warmth of Vinz’s family."
-},
-"2dd584effed2204b": {
-"lang": "fr",
-"text": "En effet, grand-mère, sœur et tante y forment un foyer où l’affection se cache sous un vacarme ininterrompu."
-},
-"0dd51161d536daf7": {
-"lang": "en",
-"text": "Indeed, grandmother, sister and aunt form there a household where affection hides beneath an unceasing din."
-},
-"6b8c13c56f3d5640": {
-"lang": "fr",
-"text": "C’est précisément cette idée que l’on observe lorsque Vinz crie « Mamie » pour avoir du sel et que sa grand-mère apporte la salière."
-},
-"ea1fe905950da9ec": {
-"lang": "en",
-"text": "It is precisely this idea that we see when Vinz shouts “Granny” to get some salt and his grandmother brings the salt cellar."
-},
-"efb688e2f6f1575d": {
-"lang": "fr",
-"text": "Ce détail est loin d’être anodin : la grand-mère a beau se plaindre des « sauvages » qui brûlent l’école, elle sert son petit-fils."
-},
-"f2bcdb931352036e": {
-"lang": "en",
-"text": "This detail is far from insignificant: the grandmother may complain about the “savages” who burn down the school, but she still serves her grandson."
-},
-"cf88db435aa67965": {
-"lang": "fr",
-"text": "Cela est d’autant plus frappant que la chambre de Vinz est « rangée au fil à plomb »."
-},
-"59852d48be954b61": {
-"lang": "en",
-"text": "This is all the more striking because Vinz’s bedroom is “tidy to the plumb line”."
-},
-"e5e2515a4f4b2578": {
-"lang": "fr",
-"text": "Il est donc clair que la famille de Vinz reste un lieu d’affection."
-},
-"f93a8d64de0e7f7c": {
-"lang": "en",
-"text": "It is therefore clear that Vinz’s family remains a place of affection."
-},
-"1b3e09248182cc32": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que la famille d’Hubert est fragilisée par l’absence et la pauvreté."
-},
-"c5dc36bcc5d0b98a": {
-"lang": "en",
-"text": "However, it is just as clear that Hubert’s family is weakened by absence and poverty."
-},
-"37d00a66c45d7bf7": {
-"lang": "fr",
-"text": "De fait, le père ne donne pas de nouvelles et un frère est en prison."
-},
-"72340e4a5ce8530a": {
-"lang": "en",
-"text": "Indeed, the father gives no news and a brother is in prison."
-},
-"84da152e899ddc74": {
-"lang": "fr",
-"text": "On le voit clairement lorsque Hubert glisse l’argent de l’EDF sous un pot de confitures : sa mère le voit, ne dit rien et soupire."
-},
-"0c8a1cf84cdb8cd1": {
-"lang": "en",
-"text": "We see this clearly when Hubert slips the electricity money under a jar of jam: his mother sees him, says nothing and sighs."
-},
-"ada19aac180c8774": {
-"lang": "fr",
-"text": "Ce que révèle cette scène, c’est qu’Hubert, loin de se contenter d’être un fils, tient lieu de père."
-},
-"20b545cc7dc229b6": {
-"lang": "en",
-"text": "What this scene reveals is that Hubert, far from being content to be a son, stands in for a father."
-},
-"1f685959c5738894": {
-"lang": "fr",
-"text": "Lorsqu’il avoue vouloir quitter la cité, sa mère, sans lever les yeux de sa couture, lui demande une « baguette »."
-},
-"c04ab6262563322c": {
-"lang": "en",
-"text": "When he admits that he wants to leave the estate, his mother, without looking up from her sewing, asks him for a “baguette”."
-},
-"a631107868985ac9": {
-"lang": "fr",
-"text": "Cette famille n’a donc rien d’un refuge : la pauvreté y transforme l’amour en charge."
-},
-"cc5a1f9e8eb378bb": {
-"lang": "en",
-"text": "This family is therefore nothing like a refuge: poverty there turns love into a burden."
-},
-"2787f5fe1b05197a": {
-"lang": "fr",
-"text": "D’une part, l’autorité familiale pèse sur Saïd ; d’autre part, il la reproduit à son tour."
-},
-"c4bd697a86793fbe": {
-"lang": "en",
-"text": "On the one hand, family authority weighs on Saïd; on the other, he in turn reproduces it."
-},
-"f9e0b9f61a5b632e": {
-"lang": "fr",
-"text": "Qui plus est, son frère Nordine lui ordonne de descendre du toit, tandis que lui-même se proclame « grand frère » devant Lathifa."
-},
-"a8c7d7b1e304e8d6": {
-"lang": "en",
-"text": "What is more, his brother Nordine orders him down from the roof, while he himself proclaims himself “big brother” to Lathifa."
-},
-"965c0f066338e9c2": {
-"lang": "fr",
-"text": "C’est notamment le cas lorsque Saïd gifle sa sœur, qui réplique aussitôt : la dispute tourne à la bagarre."
-},
-"736e3894359b6e71": {
-"lang": "en",
-"text": "This is notably the case when Saïd slaps his sister, who hits back at once: the quarrel turns into a brawl."
-},
-"bd8d728bebd1fad2": {
-"lang": "fr",
-"text": "Loin de s’incliner, Lathifa se moque de son « petit jeu de macho »."
-},
-"ff66a30a154e0d00": {
-"lang": "en",
-"text": "Far from giving in, Lathifa mocks his “little macho game”."
-},
-"b00075d193a2065a": {
-"lang": "fr",
-"text": "Cela n’enlève rien au poids de Nordine : si Samir libère Saïd, c’est « pour ton frère »."
-},
-"ca7a64134f6e9a63": {
-"lang": "en",
-"text": "That takes nothing away from Nordine’s weight: if Samir gets Saïd released, it is “for your brother”."
-},
-"e5f4e2b3ab233a11": {
-"lang": "fr",
-"text": "Ainsi, la famille, chez Saïd, est une hiérarchie qui s’impose sans pour autant le retenir."
-},
-"b4a3197bf05aa492": {
-"lang": "en",
-"text": "Thus the family, in Saïd’s case, is a hierarchy that imposes itself without for all that holding him back."
-},
-"3d7fc448446b2e63": {
-"lang": "fr",
-"text": "Pour conclure, il apparaît donc que Kassovitz représente la famille sous trois jours : foyer chaleureux chez Vinz, cellule fragilisée chez Hubert, hiérarchie qui retient mal Saïd."
-},
-"379b088bd6e15ced": {
-"lang": "en",
-"text": "To conclude, it therefore appears that Kassovitz represents the family in three lights: a warm household for Vinz, a weakened unit for Hubert, a hierarchy that holds Saïd back poorly."
-},
-"ea2985718f2a6ebf": {
-"lang": "fr",
-"text": "Aucune de ces familles ne suffit pourtant à détourner les garçons de la violence."
-},
-"c42c83e866224538": {
-"lang": "en",
-"text": "None of these families, however, is enough to turn the boys away from violence."
-},
-"ba0afb5ce4b20e76": {
-"lang": "fr",
-"text": "Il convient de se demander dans quelle mesure La Haine est un film anti-flic, puisqu’un policier y tue Vinz."
-},
-"c7951629f4c30daa": {
-"lang": "en",
-"text": "We should ask to what extent La Haine is an anti-cop film, since a policeman kills Vinz in it."
-},
-"5582e3b87f18b78e": {
-"lang": "fr",
-"text": "Certes, la brutalité policière y est dénoncée avec force ; toutefois, le film montre aussi des policiers humains et la violence des jeunes eux-mêmes."
-},
-"b6d1c07f19826201": {
-"lang": "en",
-"text": "Admittedly, police brutality is forcefully denounced in it; however, the film also shows human policemen and the violence of the young men themselves."
-},
-"79ab4fbcbeddf00a": {
-"lang": "fr",
-"text": "Tout d’abord, il est indéniable que le film dénonce la brutalité de certains policiers."
-},
-"a6785bca37e43eef": {
-"lang": "en",
-"text": "First of all, it is undeniable that the film denounces the brutality of certain policemen."
-},
-"5b528ad1949ea183": {
-"lang": "fr",
-"text": "De fait, des policiers déclenchent le drame, de la bavure initiale au coup de feu final."
-},
-"9c4484118ebe54aa": {
-"lang": "en",
-"text": "Indeed, policemen set off the tragedy, from the initial blunder to the final gunshot."
-},
-"6f3b2e6701a111c3": {
-"lang": "fr",
-"text": "Il suffit de penser à la dernière scène : le policier que Vinz a insulté le matin le gifle, puis pose son arme sur sa tempe."
-},
-"7cd95a01462f39f7": {
-"lang": "en",
-"text": "You need only think of the last scene: the policeman whom Vinz insulted in the morning slaps him, then puts his gun to his temple."
-},
-"0b27a5e134d19d5b": {
-"lang": "fr",
-"text": "Ce qui frappe, c’est la rancune : « tu m’insultes plus, là ? », lance-t-il, tandis qu’un collègue s’inquiète sans intervenir."
-},
-"8a61393518a02fe2": {
-"lang": "en",
-"text": "What is striking is the spite: “you’re not insulting me any more, are you?”, he says, while a colleague worries without intervening."
-},
-"e153e36515ff5c1d": {
-"lang": "fr",
-"text": "Le fondu au noir qui suit laisse la détonation résonner dans le silence, comme un verdict."
-},
-"8c31bac9bf34ea11": {
-"lang": "en",
-"text": "The fade to black that follows lets the detonation echo in the silence, like a verdict."
-},
-"697d934b306f86d2": {
-"lang": "fr",
-"text": "C’est en cela que le film peut sembler anti-flic : la violence policière y ouvre et ferme l’engrenage."
-},
-"c4d6d8ba89705716": {
-"lang": "en",
-"text": "It is in this that the film can seem anti-cop: police violence opens and closes the chain of events in it."
-},
-"a001a140f7f30788": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que le film ne montre pas tous les policiers sous un jour hostile."
-},
-"7900644db3347bef": {
-"lang": "en",
-"text": "However, it is just as clear that the film does not show all policemen in a hostile light."
-},
-"0baeff5675687f7f": {
-"lang": "fr",
-"text": "En effet, certains se montrent patients, voire courageux."
-},
-"6214fe6e78afdc71": {
-"lang": "en",
-"text": "Indeed, some of them prove patient, even courageous."
-},
-"ab8b5a023c5932d5": {
-"lang": "fr",
-"text": "Il suffit de considérer Samir pour s’en rendre compte : blessé par un coup de fusil, il s’interpose encore entre les jeunes et ses collègues."
-},
-"f947b9d214806a59": {
-"lang": "en",
-"text": "You need only consider Samir to see this: wounded by a gunshot, he still steps in between the young men and his colleagues."
-},
-"82c62cb7f6f62f95": {
-"lang": "fr",
-"text": "Il assure que la plupart des policiers sont là « pour vous protéger », mais Hubert lui répond : « Qui nous protège de vous ? »"
-},
-"31394877e79c9b3d": {
-"lang": "en",
-"text": "He insists that most policemen are there “to protect you”, but Hubert answers: “Who protects us from you?”"
-},
-"135e1462326df784": {
-"lang": "fr",
-"text": "Cette question reste sans réponse, mais le film laisse à Samir le temps de plaider sa cause."
-},
-"828d9b73abcd2b42": {
-"lang": "en",
-"text": "That question goes unanswered, but the film gives Samir time to plead his case."
-},
-"08ca9093b97b1e6c": {
-"lang": "fr",
-"text": "On comprend dès lors pourquoi La Haine échappe à une lecture simplement anti-flic."
-},
-"ce883ef1d09ac78f": {
-"lang": "en",
-"text": "One can therefore understand why La Haine escapes a purely anti-cop reading."
-},
-"4aa90f6822e0af42": {
-"lang": "fr",
-"text": "En dernier lieu, la violence des jeunes eux-mêmes ne saurait être sous-estimée."
-},
-"aec6bf550deb9c93": {
-"lang": "en",
-"text": "Lastly, the violence of the young men themselves cannot be underestimated."
-},
-"f5165b35f6c53e55": {
-"lang": "fr",
-"text": "En effet, non seulement Vinz menace de tuer un policier, mais Hubert frappe aussi un CRS."
-},
-"f12f519e6972b157": {
-"lang": "en",
-"text": "Indeed, not only does Vinz threaten to kill a policeman, but Hubert also strikes a riot policeman."
-},
-"23eb26a2151ae9c2": {
-"lang": "fr",
-"text": "Prenons l’exemple de la cave : Vinz braque son arme sur un CRS, et Hubert l’assomme de peur que Vinz ne tire."
-},
-"9af1edd928c3dc43": {
-"lang": "en",
-"text": "Let us take the example of the cellar: Vinz points his gun at a riot policeman, and Hubert knocks the man out for fear that Vinz may fire."
-},
-"2aec6f0a7dcbf045": {
-"lang": "fr",
-"text": "Vinz l’avoue dans le RER : si Hubert n’avait pas bougé, il aurait tiré sans hésiter."
-},
-"7c74d125c7f117c6": {
-"lang": "en",
-"text": "Vinz admits it on the RER: had Hubert not moved, he would have fired without hesitating."
-},
-"23e48115d8687909": {
-"lang": "fr",
-"text": "Hubert résume la leçon du film : « la haine attire la haine »."
-},
-"bed4b90006c56d8e": {
-"lang": "en",
-"text": "Hubert sums up the lesson of the film: “hatred breeds hatred”."
-},
-"0dcc5dc90652931f": {
-"lang": "fr",
-"text": "C’est en cela que La Haine accuse moins la police que l’engrenage où chacun nourrit la haine de l’autre."
-},
-"1bc5856ac3bae8d5": {
-"lang": "en",
-"text": "It is in this that La Haine accuses the police less than the chain of events in which each feeds the other’s hatred."
-},
-"f0258e302ae5dc2b": {
-"lang": "fr",
-"text": "Pour conclure, nous avons donc tâché de montrer que La Haine dénonce la violence policière sans condamner tous les policiers, et qu’elle montre aussi la violence des jeunes."
-},
-"f7e7fe3b50b1630d": {
-"lang": "en",
-"text": "To conclude, we have therefore tried to show that La Haine denounces police violence without condemning all policemen, and that it also shows the violence of the young men."
-},
-"f14ac1288bed65ac": {
-"lang": "fr",
-"text": "C’est moins un film anti-flic qu’un film contre la haine."
-},
-"f647788640c2664e": {
-"lang": "en",
-"text": "It is less an anti-cop film than a film against hatred."
-},
-"14059f800cae1650": {
-"lang": "fr",
-"text": "Dans la mesure où le cinéma moderne est en couleurs, on pourrait s’attendre à ce que le noir et blanc de La Haine ne soit qu’un choix esthétique."
-},
-"1b57b0ec56ae7c2b": {
-"lang": "en",
-"text": "Given that modern cinema is in colour, one might expect the black and white of La Haine to be no more than an aesthetic choice."
-},
-"ca6404191d185fce": {
-"lang": "fr",
-"text": "Certes, l’image sans couleur donne du style au film ; toutefois, elle grise la cité, joue de l’ombre et de la lumière et ferme le film sur un écran noir."
-},
-"1a8cd139e314f998": {
-"lang": "en",
-"text": "Admittedly, the colourless image gives the film style; however, it greys the estate, plays on shadow and light and closes the film on a black screen."
-},
-"956675a59008efac": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer le monde gris que le noir et blanc impose à la cité."
-},
-"6a9e956fff96608d": {
-"lang": "en",
-"text": "First of all, we should consider the grey world that black and white imposes on the estate."
-},
-"324fe5770a2feb3a": {
-"lang": "fr",
-"text": "En effet, sans couleurs, la cité n’offre plus que des façades, de la suie et des carcasses de voitures."
-},
-"d0e8fc41f0e4cf03": {
-"lang": "en",
-"text": "Indeed, without colours, the estate offers nothing but façades, soot and burnt-out cars."
-},
-"bed17e8ead05df7d": {
-"lang": "fr",
-"text": "Penchons-nous sur le trajet en RER : sous les yeux d’Hubert, tout est « gris et triste »."
-},
-"b97d4b91bebace6a": {
-"lang": "en",
-"text": "Let us look closely at the RER journey: before Hubert’s eyes, everything is “grey and sad”."
-},
-"037f959f98625e86": {
-"lang": "fr",
-"text": "À force de défiler sous le même gris, ce paysage traduit l’ennui et le désœuvrement des garçons."
-},
-"e833224ce9c182d1": {
-"lang": "en",
-"text": "By dint of filing past under the same grey, this landscape conveys the boredom and idleness of the boys."
-},
-"10991480e1832716": {
-"lang": "fr",
-"text": "La salle de boxe incendiée, aux murs « noirs de suie », confirme que tout effort finit en fumée."
-},
-"da6844167d49aa24": {
-"lang": "en",
-"text": "The burnt-out boxing hall, its walls “black with soot”, confirms that every effort ends in smoke."
-},
-"93748e49c8de16b5": {
-"lang": "fr",
-"text": "Ainsi, le noir et blanc fait de la cité un monde gris, sans éclat et sans issue."
-},
-"ceb3fdf466ad2532": {
-"lang": "en",
-"text": "Thus black and white makes the estate a grey world, without brilliance and without a way out."
-},
-"fe65ef1baf48e7f0": {
-"lang": "fr",
-"text": "De plus, il est essentiel de garder à l’esprit que l’ombre et la lumière dramatisent ce que l’on voit."
-},
-"dcca6b585bfadaab": {
-"lang": "en",
-"text": "Moreover, it is essential to bear in mind that shadow and light dramatise what we see."
-},
-"6c679eba409d3a04": {
-"lang": "fr",
-"text": "Qui plus est, elles rendent la violence fascinante et inquiétante."
-},
-"bc006dce5968be73": {
-"lang": "en",
-"text": "What is more, they make violence fascinating and disturbing."
-},
-"d8c5eb0494e3b9ff": {
-"lang": "fr",
-"text": "Prenons l’exemple de l’arme chromée de Vinz : elle « brille dans la pénombre » et prend une allure « presque sacrée »."
-},
-"88e4eaf55e19ceae": {
-"lang": "en",
-"text": "Let us take the example of Vinz’s chromed weapon: it “gleams in the half-light” and takes on an air that is “almost sacred”."
-},
-"ebf76c5647e15b35": {
-"lang": "fr",
-"text": "Dans un film sans couleur, la lumière seule donne à l’arme son éclat, et Saïd, fasciné, la manipule avec admiration."
-},
-"468678fc20455dff": {
-"lang": "en",
-"text": "In a colourless film, light alone gives the weapon its gleam, and Saïd, fascinated, handles it with admiration."
-},
-"a18ded3d99f971e6": {
-"lang": "fr",
-"text": "Plus tard, aux Halles, Vinz n’est plus, devant les écrans, qu’une « ombre chinoise », forme noire sans visage."
-},
-"80d0788373256f06": {
-"lang": "en",
-"text": "Later, at Les Halles, Vinz is no more, in front of the screens, than a “shadow figure”, a black shape without a face."
-},
-"b8632b551aa33148": {
-"lang": "fr",
-"text": "C’est en cela que le noir et blanc rend la violence tentante avant de la montrer dangereuse."
-},
-"4be0c709c5cdbfc2": {
-"lang": "en",
-"text": "It is in this that black and white makes violence tempting before showing it to be dangerous."
-},
-"fbb5d1e925dca594": {
-"lang": "fr",
-"text": "En dernier lieu, le noir pur, qui ouvre et ferme le film, ne saurait être sous-estimé."
-},
-"12fb376c7ad054d3": {
-"lang": "en",
-"text": "Lastly, the pure black that opens and closes the film cannot be underestimated."
-},
-"b1706efda6488c14": {
-"lang": "fr",
-"text": "De fait, une voix raconte sur fond noir la chute d’un homme, et l’image redevient noire à la fin."
-},
-"fec3b006f8133efe": {
-"lang": "en",
-"text": "Indeed, a voice tells, over a black background, of a man’s fall, and the image turns black again at the end."
-},
-"80b4a91558652020": {
-"lang": "fr",
-"text": "Songeons à la dernière séquence : le jour se lève « timidement », puis le coup part et l’écran s’assombrit."
-},
-"6be8bd366e502212": {
-"lang": "en",
-"text": "Let us think of the last sequence: day breaks “timidly”, then the shot goes off and the screen darkens."
-},
-"b89220a33eac663e": {
-"lang": "fr",
-"text": "Si l’on compare avec la nuit, cette aube promet un répit ; or c’est à ce moment que Vinz tombe."
-},
-"adda147edb068bcd": {
-"lang": "en",
-"text": "If we compare with the night, this dawn promises respite; yet it is at this moment that Vinz falls."
-},
-"fe63d3c53e80c298": {
-"lang": "fr",
-"text": "Privé d’image, le spectateur n’entend plus qu’« une seule détonation » : le noir devient bel et bien le dernier mot."
-},
-"69283d81bd21715b": {
-"lang": "en",
-"text": "Deprived of an image, the viewer hears only “a single detonation”: black becomes well and truly the last word."
-},
-"44370e6dd35b2678": {
-"lang": "fr",
-"text": "Il est donc clair que le noir, qui ouvrait la chute, en marque aussi l’atterrissage."
-},
-"243511687168c799": {
-"lang": "en",
-"text": "It is therefore clear that the black that opened the fall also marks the landing."
-},
-"2ac5306ea1e22e0b": {
-"lang": "fr",
-"text": "Pour conclure, si le noir et blanc donne au film une élégance indéniable, il n’en demeure pas moins que son rôle est dramatique."
-},
-"3cd4678973db73c6": {
-"lang": "en",
-"text": "To conclude, although black and white gives the film an undeniable elegance, the fact remains that its role is dramatic."
-},
-"e1b52c00442649ce": {
-"lang": "fr",
-"text": "Il grise la cité, éclaire et obscurcit la violence, puis laisse au noir le dernier mot."
-},
-"312106fe33e269e3": {
-"lang": "en",
-"text": "It greys the estate, lights and darkens violence, then leaves black the last word."
-},
-"70c8f231d72cd201": {
-"lang": "fr",
-"text": "Il convient de se demander dans quelle mesure Kassovitz cherche seulement à choquer le spectateur par la violence."
-},
-"56cd0a57381c758d": {
-"lang": "en",
-"text": "We should ask to what extent Kassovitz is only trying to shock the viewer through violence."
-},
-"24a78758075cc429": {
-"lang": "fr",
-"text": "Certes, la violence frappe ; toutefois, il commence par faire rire, par attacher le spectateur à ses héros, puis par l’inquiéter, avant un choc final dont l’image même se dérobe."
-},
-"9f1da792d31afeb7": {
-"lang": "en",
-"text": "Admittedly, the violence strikes home; however, he begins by making us laugh, by attaching the viewer to his heroes, then by unsettling him, before a final shock whose very image slips away."
-},
-"4334beaef2249a8e": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer le rire, qui attache le spectateur aux trois amis."
-},
-"b1c04e4e04f3f0e0": {
-"lang": "en",
-"text": "First of all, we should consider the laughter that attaches the viewer to the three friends."
-},
-"89c5911fd33a3403": {
-"lang": "fr",
-"text": "En effet, on rit des maladresses des garçons avant de craindre pour eux."
-},
-"ac1714691a44f1cd": {
-"lang": "en",
-"text": "Indeed, we laugh at the boys’ blunders before fearing for them."
-},
-"a4ff93e2c20d87bb": {
-"lang": "fr",
-"text": "Le meilleur exemple en est la voiture volée : les amis la font démarrer avec une balle, puis découvrent que personne ne sait conduire."
-},
-"7c32398265b0d578": {
-"lang": "en",
-"text": "The best example of this is the stolen car: the friends start it with a bullet, then discover that nobody can drive."
-},
-"ced9b0571273c8ec": {
-"lang": "fr",
-"text": "Ce que révèle cette scène, c’est que la comédie naît de leur échec : « Qui c’est qui sait conduire ? »"
-},
-"764b4b3b1732a2cf": {
-"lang": "en",
-"text": "What this scene reveals is that the comedy springs from their failure: “Who can drive?”"
-},
-"ac9fd444f1ee5b15": {
-"lang": "fr",
-"text": "Cela est d’autant plus frappant que l’arme, objet de peur, ne sert ici que de pièce de métal."
-},
-"ab8902dbd020055c": {
-"lang": "en",
-"text": "This is all the more striking because the gun, an object of fear, serves here as no more than a piece of metal."
-},
-"764b45c6cb71d358": {
-"lang": "fr",
-"text": "Ainsi, le rire attache le spectateur aux garçons pour que leur sort le touche ensuite."
-},
-"b6bb72f50611d440": {
-"lang": "en",
-"text": "Thus the laughter attaches the viewer to the boys so that their fate may touch him afterwards."
-},
-"c9b87a4b257798a0": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que Kassovitz fait naître une angoisse que les personnages ne partagent pas."
-},
-"1a09c62cb1c98014": {
-"lang": "en",
-"text": "However, it is just as clear that Kassovitz creates an anxiety that the characters do not share."
-},
-"b862d224d0d81fa7": {
-"lang": "fr",
-"text": "De fait, le spectateur sait que Vinz porte l’arme, alors qu’Hubert l’ignore."
-},
-"c4c82331b9f04a8a": {
-"lang": "en",
-"text": "Indeed, the viewer knows that Vinz is carrying the gun, whereas Hubert does not."
-},
-"b6b8cbbc054aca53": {
-"lang": "fr",
-"text": "Le meilleur exemple que l’on puisse en donner est celui de la scène du couloir d’hôpital, où Vinz, la main tremblante, cache son arme dans son dos."
-},
-"730465f6ba90f925": {
-"lang": "en",
-"text": "The best example one can give of this is that of the hospital corridor scene, where Vinz, his hand trembling, hides his gun behind his back."
-},
-"4df69125b4b36498": {
-"lang": "fr",
-"text": "Hubert y voit l’une de ces « provocations » habituelles et s’apprête à partir ; le spectateur, lui, retient son souffle."
-},
-"ffe44e4f39693687": {
-"lang": "en",
-"text": "Hubert sees in it one of those usual “provocations” and prepares to leave; the viewer, for his part, holds his breath."
-},
-"f385bd7f7b9ea4ab": {
-"lang": "fr",
-"text": "Peut-être Kassovitz cherche-t-il ainsi à faire sentir quelque chose d’inquiétant : la violence est toute proche."
-},
-"c83c764f3dfe81b7": {
-"lang": "en",
-"text": "Perhaps Kassovitz is trying in this way to make us feel something disquieting: violence is very close."
-},
-"3a9cf82f198d0cab": {
-"lang": "fr",
-"text": "C’est donc par l’attente, plus que par le sang, que le film trouble le spectateur."
-},
-"0f4b5d7fbf757b4b": {
-"lang": "en",
-"text": "It is therefore through waiting, more than through blood, that the film disturbs the viewer."
-},
-"c7e1df839b2f1bd4": {
-"lang": "fr",
-"text": "Qui plus est, le dénouement est conçu pour bouleverser."
-},
-"f20659658b1c6a12": {
-"lang": "en",
-"text": "What is more, the ending is designed to overwhelm."
-},
-"cc145a81f0d7a4e6": {
-"lang": "fr",
-"text": "En effet, le spectateur suit Hubert qui court vers ses amis et, comme lui, arrive trop tard."
-},
-"5a3d1c5d40527c66": {
-"lang": "en",
-"text": "Indeed, the viewer follows Hubert as he runs towards his friends and, like him, arrives too late."
-},
-"d565abc6bf2b67a0": {
-"lang": "fr",
-"text": "Songeons à la fin, qui illustre cette idée à la perfection : Vinz s’écroule, Hubert et le policier se braquent, puis l’écran devient noir."
-},
-"e9f89b602c1e57ae": {
-"lang": "en",
-"text": "Let us think of the ending, which illustrates this idea perfectly: Vinz collapses, Hubert and the policeman aim at each other, then the screen goes black."
-},
-"3627a425f12754de": {
-"lang": "fr",
-"text": "Ce détail est loin d’être anodin : le travelling avant vers Saïd, qui ferme les yeux, associe le spectateur à sa peur."
-},
-"610a57e5bbd2372f": {
-"lang": "en",
-"text": "This detail is far from insignificant: the forward tracking shot towards Saïd, who shuts his eyes, ties the viewer to his fear."
-},
-"d7d2aa9208364866": {
-"lang": "fr",
-"text": "Bien que le spectateur ne voie plus rien, il entend « une seule détonation » : l’imagination fait le reste."
-},
-"55ad9c73f74dd284": {
-"lang": "en",
-"text": "Although the viewer no longer sees anything, he hears “a single detonation”: the imagination does the rest."
-},
-"0195fe0cacdb2205": {
-"lang": "fr",
-"text": "Il est donc clair que Kassovitz bouleverse en privant le spectateur de l’image."
-},
-"742064854b81017f": {
-"lang": "en",
-"text": "It is therefore clear that Kassovitz overwhelms by depriving the viewer of the image."
-},
-"a00136a4024c945e": {
-"lang": "fr",
-"text": "Pour conclure, Kassovitz provoque des émotions fortes par le rire qui attache, par l’angoisse que le spectateur partage seul et par un dénouement qui lui retire l’image."
-},
-"3f71d240c5d65365": {
-"lang": "en",
-"text": "To conclude, Kassovitz provokes strong emotions through the laughter that attaches, the anxiety that the viewer shares alone and an ending that takes the image away from him."
-},
-"dfc27ba61795b1bd": {
-"lang": "fr",
-"text": "Il l’invite ainsi à ressentir plutôt qu’à seulement comprendre, et à rester troublé bien après le noir final."
-},
-"5e486d2e91c485f8": {
-"lang": "en",
-"text": "He thus invites him to feel rather than merely to understand, and to remain disturbed long after the final black."
-},
-"38c84a8c2337821e": {
-"lang": "fr",
-"text": "Il convient de se demander dans quelle mesure La Haine est un film pessimiste et anti-autoritaire, tant sa fin est brutale et sa police violente."
-},
-"451cf83b12fc27b0": {
-"lang": "en",
-"text": "We should ask to what extent La Haine is a pessimistic and anti-authoritarian film, so brutal is its ending and so violent its police."
-},
-"22a0866cde47b96d": {
-"lang": "fr",
-"text": "Certes, la fin tragique puis la violence des policiers confirment cette opinion ; toutefois, l’humour et l’amitié des trois jeunes la nuancent."
-},
-"c0dad85826aec430": {
-"lang": "en",
-"text": "Admittedly, the tragic ending and then the violence of the police confirm this opinion; however, the humour and friendship of the three young men qualify it."
-},
-"bbb178f0689498b3": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer le pessimisme du film, fondé sur l’image d’une chute inévitable."
-},
-"95098b98eb7e1e7d": {
-"lang": "en",
-"text": "First of all, we should consider the film’s pessimism, which is based on the image of an unavoidable fall."
-},
-"f9abd8bb37d1d18b": {
-"lang": "fr",
-"text": "De fait, l’histoire de l’homme qui tombe d’un immeuble, racontée par Hubert, annonce un atterrissage brutal."
-},
-"911ba58121476ee2": {
-"lang": "en",
-"text": "Indeed, the story of the man who falls from a building, told by Hubert, announces a brutal landing."
-},
-"facac14a3f74defc": {
-"lang": "fr",
-"text": "C’est précisément cette idée que l’on observe lorsque, à l’aube, un policier pose son arme sur la tempe de Vinz et que le coup part."
-},
-"4f9e492ec90d3e77": {
-"lang": "en",
-"text": "This is precisely the idea we see when, at dawn, a policeman places his gun against Vinz’s temple and the shot goes off."
-},
-"29eaeb10c542e02c": {
-"lang": "fr",
-"text": "En choisissant de finir sur un écran noir et une seule détonation, Kassovitz laisse le spectateur sans réponse."
-},
-"fe00115da957aa80": {
-"lang": "en",
-"text": "By choosing to end on a black screen and a single detonation, Kassovitz leaves the viewer without an answer."
-},
-"ea9ac4573c0be2e1": {
-"lang": "fr",
-"text": "Vinz est abattu par un policier dont il s’était moqué le jour même : la chute était inscrite."
-},
-"65f71d917b0a8be6": {
-"lang": "en",
-"text": "Vinz is shot down by a policeman whom he had mocked the same day: the fall was already written."
-},
-"bf50fc15bdb3c6a8": {
-"lang": "fr",
-"text": "On comprend dès lors pourquoi le film paraît pessimiste : la fin était annoncée dès le début."
-},
-"c9e3bd7195893920": {
-"lang": "en",
-"text": "This is why the film seems pessimistic: the ending was announced from the start."
-},
-"65028a4bdae13153": {
-"lang": "fr",
-"text": "En outre, il ne faut pas perdre de vue que le film est anti-autoritaire : il dénonce les abus policiers."
-},
-"a72c7a49f3041824": {
-"lang": "en",
-"text": "Moreover, we must not lose sight of the fact that the film is anti-authoritarian: it denounces police abuses."
-},
-"7f7cb03c43e49e30": {
-"lang": "fr",
-"text": "En effet, loin de protéger les jeunes, certains policiers les humilient et les frappent."
-},
-"bed7c976d2f4c632": {
-"lang": "en",
-"text": "Indeed, far from protecting the young men, some policemen humiliate and strike them."
-},
-"3cd79d6b9064cd57": {
-"lang": "fr",
-"text": "On le voit clairement lorsque Hubert et Saïd, menottés, sont frappés par des policiers ivres qui parlent de les abattre."
-},
-"ac85824e684fcc9c": {
-"lang": "en",
-"text": "We see it clearly when Hubert and Saïd, handcuffed, are beaten by drunken policemen who talk of shooting them down."
-},
-"a7c87d9b9f5a01c6": {
-"lang": "fr",
-"text": "Le spectateur est amené à s’interroger sur une autorité qui plaisante : frapper est « interdit par le manuel »."
-},
-"abd1bca86f5634ab": {
-"lang": "en",
-"text": "The viewer is led to question an authority that jokes: hitting is “forbidden by the manual”."
-},
-"d5df8fece3634f2e": {
-"lang": "fr",
-"text": "Un tel jugement mérite néanmoins d’être nuancé : un troisième policier, resté seul, semble avoir honte de son métier."
-},
-"f3da766b41c25f6d": {
-"lang": "en",
-"text": "Such a judgement nevertheless deserves to be qualified: a third policeman, left on his own, seems ashamed of his job."
-},
-"343d396ab9c838d7": {
-"lang": "fr",
-"text": "C’est en cela que le film critique l’abus de pouvoir plus que l’autorité elle-même."
-},
-"7980c08a80339562": {
-"lang": "en",
-"text": "This is how the film criticises the abuse of power rather than authority itself."
-},
-"27c156e18d2455e4": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que le film ne se réduit pas au désespoir : l’humour et l’amitié y résistent."
-},
-"7798d1d8acc9aa5e": {
-"lang": "en",
-"text": "However, it is equally clear that the film is not reduced to despair: humour and friendship hold out in it."
-},
-"90f00cdac21f71bc": {
-"lang": "fr",
-"text": "Qui plus est, Saïd, Vinz et Hubert rient et se soutiennent même quand tout va mal."
-},
-"bcd9a65695fb5ef5": {
-"lang": "en",
-"text": "What is more, Saïd, Vinz and Hubert laugh and support one another even when everything goes wrong."
-},
-"76a1cae6d27724e5": {
-"lang": "fr",
-"text": "C’est notamment le cas lorsque, à l’aube, Vinz remet son arme à Hubert d’un clin d’œil, puis rit d’une blague de Saïd."
-},
-"e3016e29b2754ff9": {
-"lang": "en",
-"text": "This is notably the case when, at dawn, Vinz hands his gun to Hubert with a wink, then laughs at one of Saïd’s jokes."
-},
-"e024aeef196c7a2a": {
-"lang": "fr",
-"text": "Ce qui frappe, c’est que ce rire précède de peu la voiture banalisée qui arrive."
-},
-"ea48187d4b6ebb8b": {
-"lang": "en",
-"text": "What is striking is that this laughter comes just before the unmarked car arrives."
-},
-"160e6e43c278c768": {
-"lang": "fr",
-"text": "Si Kassovitz avait voulu un film désespéré, il n’aurait pas offert aux trois amis ce dernier éclat de rire."
-},
-"b25b6c9e3637125b": {
-"lang": "en",
-"text": "If Kassovitz had wanted a despairing film, he would not have offered the three friends this last burst of laughter."
-},
-"2687a0eb8a5665db": {
-"lang": "fr",
-"text": "Il est donc clair que le film est pessimiste par son dénouement plus que par ses personnages."
-},
-"a0fcb9145add888e": {
-"lang": "en",
-"text": "It is therefore clear that the film is pessimistic through its outcome more than through its characters."
-},
-"563a44b17c38cffa": {
-"lang": "fr",
-"text": "Pour conclure, il apparaît donc que La Haine est pessimiste par sa fin et anti-autoritaire par son regard sur la police."
-},
-"71aac9766fe435a9": {
-"lang": "en",
-"text": "To conclude, it therefore appears that La Haine is pessimistic through its ending and anti-authoritarian through its view of the police."
-},
-"6359bb4ee9aace3c": {
-"lang": "fr",
-"text": "Ce jugement doit toutefois être nuancé : l’humour, l’amitié et un policier honteux y résistent."
-},
-"7c7d2c048ee2ff84": {
-"lang": "en",
-"text": "This judgement must nevertheless be qualified: humour, friendship and an ashamed policeman hold out against it."
-},
-"10b2b6ec2018a95d": {
-"lang": "fr",
-"text": "Le film est sombre, mais il n’est jamais sans humanité."
-},
-"69f6aa97315c0abc": {
-"lang": "en",
-"text": "The film is dark, but it is never without humanity."
-},
-"c16805c9da9cac51": {
-"lang": "fr",
-"text": "Il serait trop simpliste d’affirmer que La Haine ne parle que d’une cité : à mon avis, ce film mérite largement d’être étudié par les générations futures."
-},
-"287e9ea7708d23d8": {
-"lang": "en",
-"text": "It would be far too simplistic to claim that La Haine speaks only of one housing estate: in my view, this film thoroughly deserves to be studied by future generations."
-},
-"be6c11390a7ca752": {
-"lang": "fr",
-"text": "La façon dont Kassovitz traite la haine, les images et le jugement du spectateur mérite réflexion ; toutefois, le film ne donne aucune solution."
-},
-"f95fc26e30553388": {
-"lang": "en",
-"text": "The way in which Kassovitz treats hatred, images and the viewer’s judgement deserves reflection; however, the film offers no solution."
-},
-"77bcd220df67e1b6": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer l’engrenage de la haine, qui touche la cité comme Paris."
-},
-"cacb2b9a053dd596": {
-"lang": "en",
-"text": "First of all, we should consider the spiral of hatred, which affects the estate and Paris alike."
-},
-"d6aded0815c73ed5": {
-"lang": "fr",
-"text": "De fait, chaque violence appelle une autre, des policiers aux jeunes puis aux skinheads."
-},
-"14ee83a25934e989": {
-"lang": "en",
-"text": "Indeed, every act of violence calls for another, from the police to the young men and then to the skinheads."
-},
-"e2e04912206c6ede": {
-"lang": "fr",
-"text": "Il suffit de penser à la cour où Hubert, qui disait que « la haine attire la haine », somme Vinz de tirer sur un skin."
-},
-"991f0f10f2ea527c": {
-"lang": "en",
-"text": "One need only think of the courtyard where Hubert, who had said that “hatred attracts hatred”, orders Vinz to shoot a skinhead."
-},
-"13c8c0b59d447e9f": {
-"lang": "fr",
-"text": "À travers ces mots, le film énonce sa leçon : Vinz a beau tenir le skin à sa merci, il laisse retomber son bras."
-},
-"9d6386489c186a76": {
-"lang": "en",
-"text": "Through these words, the film states its lesson: although Vinz has the skinhead at his mercy, he lets his arm drop."
-},
-"bd66f5be0b45efff": {
-"lang": "fr",
-"text": "Si l’on compare avec la fin, où Vinz meurt bien qu’il n’ait pas tiré, cette leçon paraît cruelle."
-},
-"e7b684bc0e25cc15": {
-"lang": "en",
-"text": "If we compare with the ending, where Vinz dies although he has not fired, this lesson seems cruel."
-},
-"6845b937c33adbac": {
-"lang": "fr",
-"text": "Ainsi, loin de se limiter à une cité, le film mérite d’être étudié pour sa leçon sur la violence."
-},
-"003a182322412b5b": {
-"lang": "en",
-"text": "Thus, far from being limited to one estate, the film deserves to be studied for its lesson on violence."
-},
-"b8f22dba33e1144d": {
-"lang": "fr",
-"text": "De plus, il est essentiel de garder à l’esprit que le film apprend à se méfier des images télévisées."
-},
-"8d2d12aacdaf0fc7": {
-"lang": "en",
-"text": "Moreover, it is essential to bear in mind that the film teaches us to distrust televised images."
-},
-"41d39567900eb2ed": {
-"lang": "fr",
-"text": "En effet, la télévision y choisit et déforme ce qu’elle montre des jeunes."
-},
-"e6e03c411dcd73e1": {
-"lang": "en",
-"text": "Indeed, television in it chooses and distorts what it shows of the young men."
-},
-"3b435f8de01587bd": {
-"lang": "fr",
-"text": "Il suffit de considérer le Forum des Halles pour s’en rendre compte : Vinz s’y voit à la télévision insulter des CRS, car le montage est truqué."
-},
-"057765c13f8338b1": {
-"lang": "en",
-"text": "One need only consider the Forum des Halles to realise it: Vinz sees himself on television insulting riot police, because the editing is rigged."
-},
-"7a2e02e9f3a2541e": {
-"lang": "fr",
-"text": "Ce qui frappe, c’est que Vinz et Hubert regardent ce mensonge en silence."
-},
-"ce3efa46ec7255ff": {
-"lang": "en",
-"text": "What is striking is that Vinz and Hubert watch this lie in silence."
-},
-"65d90c67d3633622": {
-"lang": "fr",
-"text": "Le film dénonce ce truquage sans pour autant le commenter : il laisse le spectateur le découvrir."
-},
-"e42953903777b6f2": {
-"lang": "en",
-"text": "The film denounces this trickery without commenting on it: it lets the viewer discover it."
-},
-"6b1565eaeb4a3975": {
-"lang": "fr",
-"text": "Il est donc clair que ce film, qui apprend à douter de l’image, mérite d’être étudié."
-},
-"94d0f1f2697afc22": {
-"lang": "en",
-"text": "It is therefore clear that this film, which teaches us to doubt the image, deserves to be studied."
-},
-"90f6695fc9e8ca8c": {
-"lang": "fr",
-"text": "En dernier lieu, la liberté que le film laisse au spectateur ne saurait être sous-estimée."
-},
-"6b320700e6322bd6": {
-"lang": "en",
-"text": "Lastly, the freedom the film leaves to the viewer must not be underestimated."
-},
-"240b05b3ba737e92": {
-"lang": "fr",
-"text": "Qui plus est, il refuse les coupables uniques et les solutions toutes faites."
-},
-"762ca92dcf627be5": {
-"lang": "en",
-"text": "What is more, it refuses single culprits and ready-made solutions."
-},
-"46b32e3cd05ffbd7": {
-"lang": "fr",
-"text": "Le meilleur exemple en est le policier Samir, qui dit aux trois amis qu’il ne sait plus comment faire avec les jeunes."
-},
-"c428502cca5a115c": {
-"lang": "en",
-"text": "The best example is the policeman Samir, who tells the three friends that he no longer knows how to deal with the young men."
-},
-"03de7968f745c5d6": {
-"lang": "fr",
-"text": "Ce que de telles paroles trahissent, c’est l’impuissance d’un policier que Vinz refuse même de saluer."
-},
-"4191fb776c806f00": {
-"lang": "en",
-"text": "What such words betray is the helplessness of a policeman whose hand Vinz will not even shake."
-},
-"5779a9f7117c1ebb": {
-"lang": "fr",
-"text": "Cela dit, le film ne propose aucune solution ; il n’en reste pas moins que le spectateur doit chercher lui-même la sienne."
-},
-"519edd147a632129": {
-"lang": "en",
-"text": "That said, the film proposes no solution; the fact remains that the viewer must look for his own."
-},
-"545dde71454af1f0": {
-"lang": "fr",
-"text": "On comprend dès lors pourquoi ce film mérite d’être étudié : il pose des questions sans réponse toute faite."
-},
-"383cce29b19403c9": {
-"lang": "en",
-"text": "This is why this film deserves to be studied: it asks questions with no ready-made answer."
-},
-"39c17f5dd174dc5b": {
-"lang": "fr",
-"text": "Pour conclure, nous avons donc tâché de montrer que La Haine mérite d’être étudié pour sa leçon sur la violence, son regard sur les images et la liberté qu’il laisse au spectateur."
-},
-"7ff5fdc5900b5a80": {
-"lang": "en",
-"text": "To conclude, we have therefore sought to show that La Haine deserves to be studied for its lesson on violence, its view of images and the freedom it leaves to the viewer."
-},
-"0a6443541e6fe9bd": {
-"lang": "fr",
-"text": "Il ne donne pas de réponse, mais il fait réfléchir."
-},
-"d5ae7c528a63cabb": {
-"lang": "en",
-"text": "It gives no answer, but it makes us think."
-},
-"7e7ac438214f634d": {
-"lang": "fr",
-"text": "Il convient de se demander dans quelle mesure les thèmes de La Haine se limitent à la violence d’une cité et intéressent peu un spectateur d’aujourd’hui."
-},
-"ee79846f0946256b": {
-"lang": "en",
-"text": "We should ask to what extent the themes of La Haine are limited to the violence of one estate and are of little interest to a viewer of today."
-},
-"141b9a70cab61b25": {
-"lang": "fr",
-"text": "Certes, la violence est le thème central ; toutefois, l’exclusion et le pouvoir des images concernent tout autant ce spectateur."
-},
-"a9a777dddcb2caa9": {
-"lang": "en",
-"text": "Admittedly, violence is the central theme; however, exclusion and the power of images concern this viewer just as much."
-},
-"ae6ec9fa51f0aacf": {
-"lang": "fr",
-"text": "Tout d’abord, il convient de considérer la violence, thème central du film, qui s’y répète sans fin."
-},
-"90d70d3c2384444b": {
-"lang": "en",
-"text": "First of all, we should consider violence, the film’s central theme, which keeps repeating in it without end."
-},
-"9ddf30c6228cda53": {
-"lang": "fr",
-"text": "De fait, chaque violence en appelle une autre, et personne ne parvient à interrompre la suite."
-},
-"1ffa2f20dce7d107": {
-"lang": "en",
-"text": "Indeed, every act of violence calls for another, and nobody manages to break the chain."
-},
-"5b4aaf368de4e75b": {
-"lang": "fr",
-"text": "Penchons-nous sur l’ouverture : un journal télévisé annonce que des émeutes ont suivi la bavure d’un inspecteur, qui a gravement blessé Abdel Ichaha."
-},
-"7e3256de76910626": {
-"lang": "en",
-"text": "Let us look at the opening: a television news bulletin announces that riots have followed an inspector’s blunder, which left Abdel Ichaha seriously injured."
-},
-"500a8161516c7d14": {
-"lang": "fr",
-"text": "Ce que révèle cette scène, c’est que le spectateur ne voit pas la bavure, seulement ses conséquences."
-},
-"6f78fadfc1be687c": {
-"lang": "en",
-"text": "What this scene reveals is that the viewer does not see the blunder, only its consequences."
-},
-"ca516ac8dfb4a2f5": {
-"lang": "fr",
-"text": "Même le chef des policiers retient ses hommes de peur qu’une bagarre n’éclate sur un toit."
-},
-"94d6f0d3a6b7ce54": {
-"lang": "en",
-"text": "Even the police chief holds his men back for fear that a fight may break out on a roof."
-},
-"aa4a85be10bcfb1b": {
-"lang": "fr",
-"text": "Ainsi, la violence est bien le thème central, et le spectateur d’aujourd’hui se demande qui pourrait l’interrompre."
-},
-"4a880a02d5e170cb": {
-"lang": "en",
-"text": "Thus violence is indeed the central theme, and the viewer today wonders who could break it."
-},
-"d752f5e1d142db78": {
-"lang": "fr",
-"text": "D’une part, la cité enferme les trois amis dans l’ennui ; d’autre part, Paris leur reste étranger."
-},
-"12fcf407874f8760": {
-"lang": "en",
-"text": "On the one hand, the estate shuts the three friends into boredom; on the other, Paris remains foreign to them."
-},
-"4244e2a4f58a0d10": {
-"lang": "fr",
-"text": "En effet, à Paris, ils ne trouvent ni leur place ni les mots qu’il faudrait."
-},
-"2bb042199c94b4e8": {
-"lang": "en",
-"text": "Indeed, in Paris they find neither their place nor the words that would be needed."
-},
-"ef15ccb368480d47": {
-"lang": "fr",
-"text": "Prenons l’exemple de la soirée du vernissage : non seulement les invités les acceptent sans a priori, mais un serveur tend aussi une coupe de champagne à Saïd."
-},
-"0b1f5bda6047414c": {
-"lang": "en",
-"text": "Let us take the example of the private-view party: not only do the guests accept them without prejudice, but a waiter also hands Saïd a glass of champagne."
-},
-"b461837e1e6d03b8": {
-"lang": "fr",
-"text": "Ce détail est loin d’être anodin : Paris les accueille, et pourtant ils se placent eux-mêmes en voleurs."
-},
-"b22491c578695516": {
-"lang": "en",
-"text": "This detail is far from insignificant: Paris welcomes them, and yet they cast themselves as thieves."
-},
-"fdff6f452639bcf3": {
-"lang": "fr",
-"text": "Si les trois amis n’avaient pas lancé tant de moqueries, personne ne leur aurait demandé de partir."
-},
-"ee06cd9a73738eb1": {
-"lang": "en",
-"text": "Had the three friends not thrown out so many jibes, nobody would have asked them to leave."
-},
-"0988018eac529a57": {
-"lang": "fr",
-"text": "Il apparaît donc que l’exclusion est double, et elle invite le spectateur d’aujourd’hui à s’interroger sur ses préjugés."
-},
-"c2d4270eef900f26": {
-"lang": "en",
-"text": "It therefore appears that exclusion is double, and it invites the viewer today to question his own prejudices."
-},
-"f6eacb3c66ccf4fc": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que le film s’intéresse à la manière dont les médias fabriquent l’opinion."
-},
-"56596a46e2668319": {
-"lang": "en",
-"text": "However, it is equally clear that the film is interested in the way the media shape opinion."
-},
-"b5c12a7017af00d9": {
-"lang": "fr",
-"text": "De fait, à l’hôpital, la presse préfère les larmes d’une mère à la déclaration d’un représentant associatif."
-},
-"3e5a18ea7ab29360": {
-"lang": "en",
-"text": "Indeed, at the hospital, the press prefers a mother’s tears to a statement from a representative of an association."
-},
-"8b6d72c3e4a359aa": {
-"lang": "fr",
-"text": "Songeons à la scène du Forum des Halles, où Vinz découvre sur un mur de téléviseurs une image de lui trafiquée par le montage."
-},
-"53992e0d6c3d90e4": {
-"lang": "en",
-"text": "Let us think of the scene at the Forum des Halles, where Vinz discovers on a wall of television screens an image of himself doctored by the editing."
-},
-"fa2899a229915fe9": {
-"lang": "fr",
-"text": "Cela est d’autant plus frappant que la mort d’Abdel y est annoncée juste avant des images d’un record de pizza."
-},
-"8c9f1acb453f408c": {
-"lang": "en",
-"text": "This is all the more striking because Abdel’s death is announced there just before images of a pizza record."
-},
-"f8ecfb03fd82039d": {
-"lang": "fr",
-"text": "Pourtant, ni Vinz ni Hubert ne réagissent : ils regardent en silence."
-},
-"dc29415a1cc7eea3": {
-"lang": "en",
-"text": "Yet neither Vinz nor Hubert reacts: they watch in silence."
-},
-"aaa8ba2511e10bcf": {
-"lang": "fr",
-"text": "Il est donc clair que le film apprend au spectateur d’aujourd’hui à douter de ce qu’il voit."
-},
-"3ce5e7afff0e33a0": {
-"lang": "en",
-"text": "It is therefore clear that the film teaches the viewer today to doubt what he sees."
-},
-"2b09b0e012c9b8d7": {
-"lang": "fr",
-"text": "Pour conclure, si la violence, l’exclusion et les images forment les grands thèmes du film, il n’en demeure pas moins que leur importance tient à une chose : le spectateur d’aujourd’hui n’y trouve aucune réponse toute faite."
-},
-"89a69113fffa467e": {
-"lang": "en",
-"text": "To conclude, although violence, exclusion and images form the film’s main themes, their importance nonetheless lies in one thing: the viewer today finds in them no ready-made answer."
-},
-"6d72336ed61c52b0": {
-"lang": "fr",
-"text": "Le film ne console pas, mais il fait réfléchir."
-},
-"3f530df3c15a6966": {
-"lang": "en",
-"text": "The film offers no consolation, but it makes us think."
-},
-"f6fc75c0992e842d": {
-"lang": "fr",
-"text": "Il serait trop simpliste d’affirmer que La Haine est un film sans défaut, ou qu’il ne vaut que par son sujet violent."
-},
-"085cc3ed50a5bb7c": {
-"lang": "en",
-"text": "It would be far too simplistic to claim that La Haine is a film without faults, or that it is worth watching only for its violent subject."
-},
-"7e913bbc96cbe08c": {
-"lang": "fr",
-"text": "La façon dont Kassovitz construit son récit et ses personnages mérite réflexion ; toutefois, son regard centré sur trois hommes en limite la portée."
-},
-"4ed70a29352fe12e": {
-"lang": "en",
-"text": "The way in which Kassovitz builds his story and his characters deserves reflection; however, his gaze centred on three men limits its reach."
-},
-"163d7e35c267512e": {
-"lang": "fr",
-"text": "De plus, il est essentiel de garder à l’esprit que la construction du film est un grand point fort."
-},
-"76cf749f031f6fb1": {
-"lang": "en",
-"text": "Moreover, it is essential to bear in mind that the construction of the film is a major strength."
-},
-"7a803174fb24bc3d": {
-"lang": "fr",
-"text": "En effet, d’emblée, la voix off d’Hubert annonce une chute, et l’action se resserre sur un seul jour."
-},
-"d5cbe10a42020aba": {
-"lang": "en",
-"text": "Indeed, from the outset, Hubert’s voice-over announces a fall, and the action is compressed into a single day."
-},
-"c1911d1108a6b720": {
-"lang": "fr",
-"text": "Le meilleur exemple en est la suite de plans rapides qui indiquent l’heure, rythmés par le tic-tac d’une trotteuse."
-},
-"4dd6d79d4509048d": {
-"lang": "en",
-"text": "The best example of this is the series of quick shots giving the time, punctuated by the ticking of a second hand."
-},
-"c3abdb2e63883283": {
-"lang": "fr",
-"text": "En choisissant de rythmer ainsi la journée, Kassovitz crée une course contre la montre."
-},
-"df7757aaa1e87739": {
-"lang": "en",
-"text": "By choosing to punctuate the day in this way, Kassovitz creates a race against the clock."
-},
-"fdb88ad2c7b60c29": {
-"lang": "fr",
-"text": "Ce qui frappe, c’est que cette course s’arrête net sur un écran noir et un seul coup de feu."
-},
-"5f44a67ca65fb123": {
-"lang": "en",
-"text": "What is striking is that this race stops dead on a black screen and a single gunshot."
-},
-"de39209c0e4dae8a": {
-"lang": "fr",
-"text": "On comprend dès lors pourquoi cette construction est un point fort : l’attente ne faiblit jamais."
-},
-"f94256f510e8680d": {
-"lang": "en",
-"text": "This is why this construction is a strength: the suspense never slackens."
-},
-"cb3ae90d187c4cb9": {
-"lang": "fr",
-"text": "En outre, il ne faut pas perdre de vue que les trois amis sont bel et bien attachants."
-},
-"6bbd008dfd4758c0": {
-"lang": "en",
-"text": "Furthermore, we must not lose sight of the fact that the three friends are truly endearing."
-},
-"2bd10665e1d7ea87": {
-"lang": "fr",
-"text": "De fait, le film les montre tour à tour drôles, maladroits et solidaires."
-},
-"fff0671c229a9ab7": {
-"lang": "en",
-"text": "Indeed, the film shows them in turn funny, clumsy and loyal to one another."
-},
-"4e69536faf946c3a": {
-"lang": "fr",
-"text": "Prenons l’exemple de la voiture volée, qui illustre cette idée à la perfection : ils s’acharnent sur l’antivol en riant, puis s’aperçoivent qu’aucun ne sait conduire."
-},
-"d065492f14069bea": {
-"lang": "en",
-"text": "Let us take the stolen car, which illustrates this idea perfectly: they struggle with the steering lock, laughing, then realise that none of them can drive."
-},
-"85bf118082a9d463": {
-"lang": "fr",
-"text": "Le spectateur est amené à s’interroger sur leur air de caïds, puisque Saïd les juge « en carton mâché »."
-},
-"2d474a1824d90def": {
-"lang": "en",
-"text": "The viewer is led to question their tough-guy image, since Saïd judges them “made of papier-mâché”."
-},
-"f406a6ea6a6ffc92": {
-"lang": "fr",
-"text": "Vinz, qui parle de tuer un policier, retire même une balle de son arme pour servir de contact."
-},
-"5582d298c29bfbc5": {
-"lang": "en",
-"text": "Vinz, who talks of killing a policeman, even takes a bullet out of his gun to serve as a contact."
-},
-"ba51206280f86180": {
-"lang": "fr",
-"text": "C’est en cela que le film rend sympathiques des garçons dont il ne cache jamais les fautes."
-},
-"18b41287c4b03f1f": {
-"lang": "en",
-"text": "This is how the film makes likeable some young men whose faults it never hides."
-},
-"a7cd5aa694fc9274": {
-"lang": "fr",
-"text": "Toutefois, il est tout aussi clair que le film a des limites : son regard reste centré sur trois hommes."
-},
-"8aa5ca7da0e31e97": {
-"lang": "en",
-"text": "However, it is equally clear that the film has limits: its gaze stays centred on three men."
-},
-"7680d36a5da6c555": {
-"lang": "fr",
-"text": "Qui plus est, les personnages féminins n’apparaissent que dans de courtes scènes."
-},
-"77be82b385be963e": {
-"lang": "en",
-"text": "What is more, the female characters appear only in short scenes."
-},
-"673f33148ecb69c0": {
-"lang": "fr",
-"text": "Le meilleur exemple que l’on puisse en donner est celui de Lathifa, sœur de Saïd, qui tient tête à son frère puis disparaît."
-},
-"9355f69dfd766df8": {
-"lang": "en",
-"text": "The best example one can give of this is that of Lathifa, Saïd’s sister, who stands up to her brother and then disappears."
-},
-"aa276b898b13e86b": {
-"lang": "fr",
-"text": "À force de suivre les trois amis, le film s’arrête peu sur leur violence, comme la gifle de Saïd à sa sœur."
-},
-"7ba7c62baa13a01a": {
-"lang": "en",
-"text": "By dint of following the three friends, the film dwells little on their violence, such as Saïd’s slap to his sister."
-},
-"b1bc763ccebd9842": {
-"lang": "fr",
-"text": "Un tel jugement mérite néanmoins d’être nuancé : Lathifa riposte aussitôt, et Hubert condamne la violence de Vinz."
-},
-"c586c81d4c9bafda": {
-"lang": "en",
-"text": "Such a judgement nevertheless deserves to be qualified: Lathifa hits back at once, and Hubert condemns Vinz’s violence."
-},
-"2793565e7cb63650": {
-"lang": "fr",
-"text": "Il est donc clair que l’étroitesse de ce regard est la principale limite du film."
-},
-"7d76a1d9dfc8aca9": {
-"lang": "en",
-"text": "It is therefore clear that the narrowness of this gaze is the film’s main limit."
-},
-"e137f10d45cebaf0": {
-"lang": "fr",
-"text": "Pour conclure, La Haine est fort par sa construction tendue et par ses trois personnages attachants."
-},
-"4a3b1c5df11c2d90": {
-"lang": "en",
-"text": "To conclude, La Haine is strong through its tense construction and its three endearing characters."
-},
-"cc100961510e80c1": {
-"lang": "fr",
-"text": "Son regard étroit en est la limite : les femmes restent en marge, et la violence des garçons est parfois traitée avec légèreté."
-},
-"42d3a2cb619630fa": {
-"lang": "en",
-"text": "Its narrow gaze is its limit: women remain in the margins, and the boys’ violence is sometimes treated lightly."
-},
-"b8b597ec12aa2055": {
-"lang": "fr",
-"text": "Le film demeure pourtant une œuvre puissante."
-},
-"1b3228d501e9d0d4": {
-"lang": "en",
-"text": "The film nonetheless remains a powerful work."
 }
 }
 }
